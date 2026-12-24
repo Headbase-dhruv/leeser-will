@@ -688,7 +688,7 @@
 }
 /* the global "label { block }" would break the checkbox row, so override it */
 .contact-form .form-checkbox .wpcf7-list-item label {
-  @apply flex items-center gap-8 cursor-pointer;
+  @apply flex items-start gap-8 cursor-pointer;
 }
 .contact-form .form-checkbox input[type="checkbox"] {
   @apply size-18 shrink-0 rounded border border-bordercolor
@@ -1047,11 +1047,11 @@
 
 /* Checkbox */
 .ser-from-subject input[type="checkbox"] {
-  @apply size-18 shrink-0 rounded border border-bordercolor
+  @apply size-18 mt-4 shrink-0 rounded border border-bordercolor
     accent-primary cursor-pointer;
 }
 .ser-from-subject label:has(input[type="checkbox"]) {
-  @apply flex items-center gap-8 cursor-pointer;
+  @apply flex gap-8 cursor-pointer;
 }
 
 /* Validation Messages */
@@ -1099,7 +1099,7 @@
     justify-center gap-16 sm:gap-28 pt-2 text-neutral-600;
 }
 .ser-from-subject .form-feature {
-  @apply flex items-center gap-8;
+  @apply flex items-start gap-8;
 }
 .ser-from-subject .form-feature svg {
   @apply shrink-0;
