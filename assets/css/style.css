@@ -562,6 +562,9 @@
   .right-\[10\%\] {
     right: 10%;
   }
+  .right-\[24\%\] {
+    right: 24%;
+  }
   .-bottom-20 {
     bottom: calc(var(--spacing) * -20);
   }
@@ -582,6 +585,15 @@
   }
   .bottom-16 {
     bottom: calc(var(--spacing) * 16);
+  }
+  .bottom-25 {
+    bottom: calc(var(--spacing) * 25);
+  }
+  .bottom-35 {
+    bottom: calc(var(--spacing) * 35);
+  }
+  .bottom-85 {
+    bottom: calc(var(--spacing) * 85);
   }
   .bottom-400 {
     bottom: calc(var(--spacing) * 400);
@@ -625,6 +637,9 @@
   .left-10 {
     left: calc(var(--spacing) * 10);
   }
+  .left-20 {
+    left: calc(var(--spacing) * 20);
+  }
   .left-50 {
     left: calc(var(--spacing) * 50);
   }
@@ -651,6 +666,9 @@
   }
   .left-\[5\%\] {
     left: 5%;
+  }
+  .left-\[5\] {
+    left: 5;
   }
   .left-\[6\%\] {
     left: 6%;
@@ -1303,6 +1321,9 @@
   .h-\[clamp\(6\.875rem\,4\.4056rem\+10\.1307vw\,16\.5625rem\)\] {
     height: clamp(6.875rem, 4.4056rem + 10.1307vw, 16.5625rem);
   }
+  .h-\[clamp\(6\.875rem\,5\.025rem\+9\.25vw\,16\.125rem\)\] {
+    height: clamp(6.875rem, 5.025rem + 9.25vw, 16.125rem);
+  }
   .h-\[clamp\(6\.875rem\,5\.5527rem\+5\.4248vw\,12\.0625rem\)\] {
     height: clamp(6.875rem, 5.5527rem + 5.4248vw, 12.0625rem);
   }
@@ -1311,6 +1332,9 @@
   }
   .h-\[clamp\(6\.1875rem\,5\.136rem\+4\.3137vw\,10\.3125rem\)\] {
     height: clamp(6.1875rem, 5.136rem + 4.3137vw, 10.3125rem);
+  }
+  .h-\[clamp\(7\.5rem\,5\.5rem\+10vw\,17\.5rem\)\] {
+    height: clamp(7.5rem, 5.5rem + 10vw, 17.5rem);
   }
   .h-\[clamp\(7\.5rem\,5\.19rem\+9\.4771vw\,16\.5625rem\)\] {
     height: clamp(7.5rem, 5.19rem + 9.4771vw, 16.5625rem);
@@ -1327,6 +1351,12 @@
   .h-\[clamp\(8\.125rem\,5\.576rem\+10\.4575vw\,18\.125rem\)\] {
     height: clamp(8.125rem, 5.576rem + 10.4575vw, 18.125rem);
   }
+  .h-\[clamp\(8rem\,6\.85rem\+5\.75vw\,13\.75rem\)\] {
+    height: clamp(8rem, 6.85rem + 5.75vw, 13.75rem);
+  }
+  .h-\[clamp\(9\.375rem\,8\.025rem\+6\.75vw\,16\.125rem\)\] {
+    height: clamp(9.375rem, 8.025rem + 6.75vw, 16.125rem);
+  }
   .h-\[clamp\(9\.625rem\,8\.9877rem\+2\.6144vw\,12\.125rem\)\] {
     height: clamp(9.625rem, 8.9877rem + 2.6144vw, 12.125rem);
   }
@@ -1335,6 +1365,9 @@
   }
   .h-\[clamp\(9\.6875rem\,7\.4671rem\+8\.8816vw\,18\.125rem\)\] {
     height: clamp(9.6875rem, 7.4671rem + 8.8816vw, 18.125rem);
+  }
+  .h-\[clamp\(9\.6875rem\,8rem\+8\.4375vw\,18\.125rem\)\] {
+    height: clamp(9.6875rem, 8rem + 8.4375vw, 18.125rem);
   }
   .h-\[clamp\(10rem\,8\.2475rem\+7\.1895vw\,16\.875rem\)\] {
     height: clamp(10rem, 8.2475rem + 7.1895vw, 16.875rem);
@@ -1350,6 +1383,9 @@
   }
   .h-\[clamp\(22\.875rem\,22\.0784rem\+3\.268vw\,26rem\)\] {
     height: clamp(22.875rem, 22.0784rem + 3.268vw, 26rem);
+  }
+  .h-\[clamp\(180px\,17\.92vw\,258px\)\] {
+    height: clamp(180px, 17.92vw, 258px);
   }
   .h-auto {
     height: auto;
@@ -2798,6 +2834,9 @@
     .not-xl\:right-0 {
       right: 0px;
     }
+    .not-xl\:right-20 {
+      right: calc(var(--spacing) * 20);
+    }
     .not-xl\:bottom-\[-16\%\] {
       bottom: -16%;
     }
@@ -3244,6 +3283,15 @@
     }
     .md\:right-\[8\%\] {
       right: 8%;
+    }
+    .md\:right-\[20\%\] {
+      right: 20%;
+    }
+    .md\:right-\[24\%\] {
+      right: 24%;
+    }
+    .md\:bottom-0 {
+      bottom: 0px;
     }
     .md\:bottom-75 {
       bottom: calc(var(--spacing) * 75);
@@ -3797,8 +3845,14 @@
     .xl\:left-\[-4\%\] {
       left: -4%;
     }
+    .xl\:left-\[8\%\] {
+      left: 8%;
+    }
     .xl\:left-\[12\%\] {
       left: 12%;
+    }
+    .xl\:left-\[15\%\] {
+      left: 15%;
     }
     .xl\:left-\[17\%\] {
       left: 17%;
@@ -3850,6 +3904,9 @@
     }
     .xl\:mr-48 {
       margin-right: calc(var(--spacing) * 48);
+    }
+    .xl\:block {
+      display: block;
     }
     .xl\:flex {
       display: flex;
