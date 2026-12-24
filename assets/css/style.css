@@ -562,6 +562,18 @@
   .right-\[10\%\] {
     right: 10%;
   }
+  .-bottom-20 {
+    bottom: calc(var(--spacing) * -20);
+  }
+  .-bottom-40 {
+    bottom: calc(var(--spacing) * -40);
+  }
+  .-bottom-50 {
+    bottom: calc(var(--spacing) * -50);
+  }
+  .-bottom-\[3\%\] {
+    bottom: calc(3% * -1);
+  }
   .bottom-0 {
     bottom: 0px;
   }
@@ -579,6 +591,9 @@
   }
   .bottom-\[0\.5\%\] {
     bottom: 0.5%;
+  }
+  .bottom-\[3\%\] {
+    bottom: 3%;
   }
   .bottom-\[8\%\] {
     bottom: 8%;
@@ -642,6 +657,9 @@
   }
   .left-\[7\%\] {
     left: 7%;
+  }
+  .left-\[8\%\] {
+    left: 8%;
   }
   .left-\[8\.5\%\] {
     left: 8.5%;
