@@ -333,6 +333,9 @@
   .overlay-dark {
     @apply absolute inset-0 h-full w-full bg-black/50;
   }
+  .overlay-dark30 {
+    @apply absolute inset-0 h-full w-full bg-black/30;
+  }
   .nav_link a {
     @apply text-heading hover:text-primary hover:no-underline transition-slow flex gap-8 items-center;
   }
