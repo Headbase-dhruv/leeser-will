@@ -1,0 +1,2543 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+
+    <title>leeser-will</title>
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+    <script defer src="./assets/js/alpine.js"></script>
+    <script defer src="./assets/js/swiper-bundle.min.js"></script>
+    <script defer src="./assets/js/glightbox.min.js"></script>
+    <script defer src="./assets/js/script.js"></script>
+
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/swiper.css" />
+    <link rel="stylesheet" href="./assets/css/glightbox.min.css" />
+    <title>Document 1</title>
+  </head>
+  <body>
+    <header x-data="{ mobileMenu: false }" class="sticky top-0 z-50 bg-white">
+      <div class="container">
+        <div class="flex items-center justify-between py-16 lg:py-24">
+          <!-- Logo -->
+          <a href="/" aria-label="TENSORIS" class="shrink-0">
+            <img
+              src="./assets/icons/HeadLogo.svg"
+              alt="TENSORIS"
+              class="h-35 md:h-48 lg:h-auto w-auto"
+            />
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav class="hidden xl:flex items-center gap-24 2xl:gap-40 nav_link">
+            <div
+              x-data="{ open: false }"
+              @mouseenter="open = true"
+              @mouseleave="open = false"
+              class="relative"
+            >
+              <a href="#" class="flex items-center gap-4">
+                Schädlingsbekämpfung
+
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="shrink-0 transition duration-300"
+                  :class="{ 'rotate-180': open }"
+                >
+                  <path
+                    d="M8 10L12 14L16 10"
+                    stroke="#111"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+
+              <!-- Dropdown -->
+              <div
+                x-show="open"
+                x-transition
+                class="absolute top-full left-0 pt-12 min-w-220"
+                x-cloak
+              >
+                <div
+                  class="bg-white rounded-2xl overflow-hidden shadow-lg border border-black/10"
+                >
+                  <a
+                    href="private_customers.html"
+                    class="block px-16 py-12 hover:bg-Backg"
+                  >
+                    Privatkunden
+                  </a>
+
+                  <a
+                    href="forBusinesses.html"
+                    class="block px-16 py-12 hover:bg-Backg"
+                  >
+                    Geschäftskunden
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <a href="service.html" class="active:text-orange">Service</a>
+            <a href="Prevention.html">Prävention</a>
+            <a href="über_uns.html">Über uns</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="karriere.html">Karriere</a>
+          </nav>
+
+          <!-- Right Side -->
+          <div class="flex items-center gap-12">
+            <!-- Desktop Button -->
+            <a href="" class="hidden sm:inline-flex btn btn-primary">
+              Kunden-Login
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button
+              type="button"
+              @click="mobileMenu = true"
+              class="xl:hidden flex items-center justify-center size-24"
+              aria-label="Open Menu"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M2 5.36667C2 5.0042 2.14399 4.65659 2.40029 4.40029C2.65659 4.14399 3.0042 4 3.36667 4H19.7667C20.1291 4 20.4767 4.14399 20.733 4.40029C20.9893 4.65659 21.1333 5.0042 21.1333 5.36667C21.1333 5.72913 20.9893 6.07675 20.733 6.33305C20.4767 6.58935 20.1291 6.73333 19.7667 6.73333H3.36667C3.0042 6.73333 2.65659 6.58935 2.40029 6.33305C2.14399 6.07675 2 5.72913 2 5.36667ZM2 12.2C2 11.8375 2.14399 11.4899 2.40029 11.2336C2.65659 10.9773 3.0042 10.8333 3.36667 10.8333H11.5667C11.9291 10.8333 12.2767 10.9773 12.533 11.2336C12.7893 11.4899 12.9333 11.8375 12.9333 12.2C12.9333 12.5625 12.7893 12.9101 12.533 13.1664C12.2767 13.4227 11.9291 13.5667 11.5667 13.5667H3.36667C3.0042 13.5667 2.65659 13.4227 2.40029 13.1664C2.14399 12.9101 2 12.5625 2 12.2ZM2 19.0333C2 18.6709 2.14399 18.3233 2.40029 18.067C2.65659 17.8107 3.0042 17.6667 3.36667 17.6667H19.7667C20.1291 17.6667 20.4767 17.8107 20.733 18.067C20.9893 18.3233 21.1333 18.6709 21.1333 19.0333C21.1333 19.3958 20.9893 19.7434 20.733 19.9997C20.4767 20.256 20.1291 20.4 19.7667 20.4H3.36667C3.0042 20.4 2.65659 20.256 2.40029 19.9997C2.14399 19.7434 2 19.3958 2 19.0333Z"
+                  fill="black"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Overlay -->
+      <div
+        x-show="mobileMenu"
+        x-transition.opacity
+        @click="mobileMenu = false"
+        class="fixed inset-0 bg-black/50 z-50 xl:hidden"
+      ></div>
+
+      <!-- Mobile Menu -->
+      <div
+        x-show="mobileMenu"
+        x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="translate-x-full"
+        x-transition:enter-end="translate-x-0"
+        x-transition:leave="transition ease-in duration-300"
+        x-transition:leave-start="translate-x-0"
+        x-transition:leave-end="translate-x-full"
+        class="not-xl:fixed top-0 right-0 h-screen not-sm:w-[83.5%] sm:w-[65%] max-w-full bg-white text-heading z-60 xl:hidden overflow-y-auto p-16 sm:p-24 relative"
+      >
+        <!-- Header -->
+        <div class="flex items-center justify-between py-16">
+          <div class="free_text">
+            <h2>Speisekarte</h2>
+          </div>
+
+          <button
+            @click="mobileMenu = false"
+            class="size-40 flex items-center justify-center"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M18 6L6 18M6 6L18 18"
+                stroke="black"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="flex flex-col gap-24 mt-40 relative z-10">
+          <div x-data="{ open: false }" class="xl:hidden">
+            <button
+              type="button"
+              @click="open = !open"
+              :class="{ 'text-orange': open }"
+              class="flex w-full items-center gap-8 text-left"
+            >
+              <span>Schädlingsbekämpfung</span>
+
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                class="shrink-0 transition-transform duration-300"
+                :class="{ 'rotate-180 text-orange': open }"
+              >
+                <path
+                  d="M8 10L12 14L16 10"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+
+            <div
+              x-ref="content"
+              x-init="$el.style.height = '0px'"
+              x-effect="$el.style.height = open ? $refs.content.scrollHeight + 'px' : '0px'"
+              class="overflow-hidden transition-all duration-300"
+            >
+              <div class="pl-16 pt-16 flex flex-col gap-16">
+                <a href="private_customers.html">Privatkunden</a>
+                <a href="forBusinesses.html">Geschäftskunden</a>
+              </div>
+            </div>
+          </div>
+          <a href="service.html">Service</a>
+          <a href="Prevention.html">Prävention</a>
+          <a href="über_uns.html">Über uns</a>
+          <a href="kontakt.html">Kontakt</a>
+          <a href="karriere.html">Karriere</a>
+
+          <a href="#" class="btn btn-primary justify-center"> Kunden-Login </a>
+        </nav>
+        <img
+          src="./assets/icons/HamburgerIcon.svg"
+          alt=""
+          class="absolute right-0 top-[22%]"
+        />
+        <img
+          src="./assets/icons/HamburgerIcon2.svg"
+          alt=""
+          class="absolute left-0 bottom-0 z-0"
+        />
+      </div>
+    </header>
+    <main>
+      <!-- Sec-1 -->
+      <section>
+        <div class="p-[clamp(1rem,0.6176rem+1.5686vw,2.5rem)]">
+          <div
+            class="relative border_rounded_lg overflow-hidden h-500 flex flex-col justify-center p-[clamp(1.5rem,0.6078rem+3.6601vw,5rem)]"
+          >
+            <img
+              src="./assets/images/SchädlingsbekämpfungHead.webp"
+              alt=""
+              class="absolute inset-0 w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-primary/30"></div>
+            <div class="relative z-10 free_text text-center">
+              <h1 class="text-white">Schädlingsbekämpfung</h1>
+
+              <nav aria-label="Breadcrumb" class="mx-auto not-md:hidden">
+                <ol class="flex flex-wrap items-center gap-8 text-white">
+                  <li>
+                    <a href="./" class="transition-opacity hover:underline">
+                      Home
+                    </a>
+                  </li>
+
+                  <li aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="shrink-0"
+                    >
+                      <path
+                        d="M10 16L14 12L10 8"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </li>
+
+                  <li class="font-medium text-white">Schädlingsbekämpfung</li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--  -->
+      <section class="my-sec ctm_sec">
+        <div class="container">
+          <div class="xl:flex row">
+            <div class="col xl:w-[60%]">
+              <span class="badge">Schädlingsbekämpfung</span>
+              <h2>Schädlingsbekämpfung, Monitoring, Prävention</h2>
+              <div class="paragraph">
+                <p>
+                  Die IHK-geprüften Techniker von Leeser & Will unterstützen
+                  Privathaushalte und Unternehmen deutschlandweit mit
+                  Leistungen, die zur jeweiligen Situation passen.
+                </p>
+                <p>
+                  Eine Maus im Keller ist das sichtbare Problem. Der Spalt unter
+                  der Tür, durch den sie hereinkommt, fällt oft erst beim
+                  genauen Hinsehen auf. Deshalb schauen wir bei Leeser & Will
+                  auf beides: den Befall und das, was ihn begünstigt.
+                </p>
+              </div>
+              <div class="grid xl:grid-cols-2 gap-16 md:gap-24">
+                <div class="bg-Backg border_rounded p-16 md:p-24 space-y-16 md:space-y-24">
+                  <h3>Schädlinge gezielt bekämpfen</h3>
+                  <div class="free_text">
+                    <p>
+                      Vor Ort prüfen wir, um welche Schädlinge es sich handelt,
+                      wo sie sich verstecken und wie weit sie sich ausgebreitet
+                      haben. Wir erklären Ihnen, welche Maßnahmen sinnvoll sind.
+                      Dann stimmen wir den Einsatz mit Ihnen ab, damit Ihr
+                      Alltag zu Hause oder im Betrieb möglichst ungestört
+                      bleibt.
+                    </p>
+                  </div>
+                </div>
+                <div class="bg-Backg border_rounded p-16 md:p-24 space-y-16 md:space-y-24">
+                  <h3>Monitoring: Erste Spuren früh erkennen</h3>
+                  <div class="free_text">
+                    <p>
+                      Beim Monitoring kontrollieren wir in festen Abständen die
+                      Stellen, an denen Schädlinge häufig auftauchen. So können
+                      wir früh reagieren, wenn wir Spuren finden. Nach einer
+                      Bekämpfung zeigen die Kontrollen, ob noch Handlungsbedarf
+                      besteht. Für Betriebe halten wir die Ergebnisse
+                      schriftlich fest.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="bg-Backg border_rounded p-16 md:p-24 space-y-16 md:space-y-24 md:col-span-2"
+                >
+                  <h3>Prävention: Einem neuen Befall vorbeugen</h3>
+                  <div class="free_text">
+                    <p>
+                      Manchmal lässt sich mit einfachen Maßnahmen viel
+                      erreichen. Wir zeigen Ihnen, welche Öffnungen Sie
+                      abdichten und wie Sie Vorräte besser schützen können. Sie
+                      erfahren, was in Ihren Räumen einen Unterschied macht.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="paragraph">
+                <p>
+                  Leeser & Will betreut Privathaushalte und Unternehmen in ganz
+                  Deutschland.
+                </p>
+                <p>
+                  Sie haben Schädlinge entdeckt oder möchten vorbeugen? Rufen
+                  Sie uns an oder schreiben Sie uns über das Kontaktformular.
+                </p>
+              </div>
+            </div>
+            <div class="xl:w-[40%]">
+              <div class="space-y-16 xl:space-y-24">
+                <div class="relative mx-auto w-fit">
+                  <img
+                    src="./assets/icons/Shape11.1.svg"
+                    alt=""
+                    class="block w-fit h-auto"
+                  />
+
+                  <img
+                    src="./assets/images/Prevention2.webp"
+                    alt=""
+                    class="absolute inset-0 w-fit h-full object-cover"
+                    style="
+                      mask-image: url(&quot;./assets/icons/Shape11.1.svg&quot;);
+                      mask-size: 100% 100%;
+                      mask-repeat: no-repeat;
+
+                      -webkit-mask-image: url(&quot;./assets/icons/Shape11.1.svg&quot;);
+                      -webkit-mask-size: 100% 100%;
+                      -webkit-mask-repeat: no-repeat;
+                    "
+                  />
+                </div>
+                <h3>Wir nehmen es mit allen auf!</h3>
+                <div class="free_text">
+                  <p>
+                    Egal ob Ratten, Mäuse, Ameisen, Wespen, Schaben, Wanzen,
+                    Tauben oder was auch sonst noch immer bei Ihnen kreucht und
+                    fleucht: Bei Leeser & Will sind Sie nur einen Anruf davon
+                    entfernt, sich wieder sorglos um die wichtigen Dinge in
+                    Ihrem Leben kümmern zu können.
+                  </p>
+                </div>
+                <div class="ctm-list">
+                  <ul>
+                    <li>Planung und Durchführung einer situationsgerechten,</li>
+                    <li>
+                      individuellen Schädlingsbekämpfung nach neuesten
+                      Richtlinien
+                    </li>
+                    <li>Prävention durch regelmäßige Kontrollen</li>
+                    <li>Objektwartung nach individuellen Plänen</li>
+                    <li>Erfahrene IHK-geprüfte Schädlingsbekämpfer</li>
+                    <li>
+                      Keine betrieblichen Ablaufstörungen durch unsere flexiblen
+                      Arbeitszeiten
+                    </li>
+                    <li>HACCP-Konzept</li>
+                    <li>IFS-Konzepte für lebensmittelproduzierende Betriebe</li>
+                    <li>Schädlingsbestimmung</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 steps -->
+      <section class="my-sec ctm_sec">
+        <div class="container">
+          <div class="flex flex-col gap-40 mt-30 xl:absolute relative z-10">
+            <div class="free_text">
+              <span class="badge">So funktioniert es</span>
+              <h2 class="max-w-500! xl:not-4xl:text-4xl!">
+                Unser konzipiertes Schritt-für-Schritt-Verfahren zur
+                Insektenbekämpfung
+              </h2>
+            </div>
+            <a href="" class="btn btn-primary">Loslegen</a>
+          </div>
+
+          <!-- desktop view -->
+          <div
+            class="@container relative w-full aspect-1710/900 overflow-clip max-[1199px]:hidden"
+            style="--stage-w: 1710px"
+          >
+            <div
+              class="absolute left-0 top-30 h-900 w-1710 origin-top-left overflow-visible"
+              style="transform: scale(tan(atan2(100cqw, var(--stage-w))))"
+            >
+              <!-- Timeline SVG: moved to left 190px / top 80px so the path starts at the 1st icon and ends behind the 4th -->
+              <svg
+                width="1340"
+                height="556"
+                viewBox="0 0 1340 556"
+                fill="none"
+                class="absolute left-50 top-80"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g filter="url(#filter0_d_2015_5446)">
+                  <path
+                    d="M50.0791 479.358C144.579 474.358 178.646 492.818 280.079 412.358C413.079 306.858 511.579 331.358 691.579 287.358C922.858 230.823 937.579 -15.7195 1289.08 32.7804"
+                    stroke="#FF6000"
+                    stroke-width="3"
+                  />
+                </g>
+                <defs>
+                  <filter
+                    id="filter0_d_2015_5446"
+                    x="0"
+                    y="0"
+                    width="1339.28"
+                    height="555.856"
+                    filterUnits="userSpaceOnUse"
+                    color-interpolation-filters="sRGB"
+                  >
+                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                    <feColorMatrix
+                      in="SourceAlpha"
+                      type="matrix"
+                      values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                      result="hardAlpha"
+                    />
+                    <feOffset dy="25" />
+                    <feGaussianBlur stdDeviation="25" />
+                    <feColorMatrix
+                      type="matrix"
+                      values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0"
+                    />
+                    <feBlend
+                      mode="normal"
+                      in2="BackgroundImageFix"
+                      result="effect1_dropShadow_2015_5446"
+                    />
+                    <feBlend
+                      mode="normal"
+                      in="SourceGraphic"
+                      in2="effect1_dropShadow_2015_5446"
+                      result="shape"
+                    />
+                  </filter>
+                </defs>
+              </svg>
+
+              <!-- Step 1 -->
+              <article class="absolute left-50 top-514 z-20 w-350">
+                <div
+                  class="relative mb-32 flex size-80 items-center justify-center rounded-[28px] bg-white shadow-[0_15px_35px_rgba(0,0,0,0.08)]"
+                >
+                  <img src="./assets/icons/Logo-icon.svg" alt="" class="h-35" />
+                </div>
+
+                <span class="absolute right-85 top-23 z-[-1]">
+                  <img src="./assets/icons/1.svg" alt="" />
+                </span>
+                <img src="" alt="" />
+                <div class="free_text gap-16">
+                  <h3>Standortbesichtigung</h3>
+                  <p class="mt-4">
+                    Lorem ipsum blandit blandit odio tellus fringilla eget
+                    elementum sollicitudin tortor est libero nec suspendisse
+                    purus est malesuada quam faucibus.
+                  </p>
+                </div>
+              </article>
+
+              <!-- Step 2 -->
+              <article class="absolute left-490 top-362 z-20 w-330">
+                <div
+                  class="relative mb-32 flex size-80 items-center justify-center rounded-[28px] bg-white shadow-[0_15px_35px_rgba(0,0,0,0.08)]"
+                >
+                  <img src="./assets/icons/Logo-icon.svg" alt="" class="h-35" />
+                </div>
+
+                <span class="absolute right-85 top-23 z-[-1]">
+                  <img src="./assets/icons/2.svg" alt="" />
+                </span>
+                <div class="free_text gap-16">
+                  <h3>Standortbesichtigung</h3>
+                  <p class="mt-4">
+                    Lorem ipsum blandit blandit odio tellus fringilla eget
+                    elementum sollicitudin tortor est libero nec suspendisse
+                    purus est malesuada quam faucibus.
+                  </p>
+                </div>
+              </article>
+
+              <!-- Step 3 -->
+              <article class="absolute left-910 top-189 z-20 w-330">
+                <div
+                  class="relative mb-32 flex size-80 items-center justify-center rounded-[28px] bg-white shadow-[0_15px_35px_rgba(0,0,0,0.08)]"
+                >
+                  <img src="./assets/icons/Logo-icon.svg" alt="" class="h-35" />
+                </div>
+
+                <span class="absolute right-85 top-23 z-[-1]">
+                  <img src="./assets/icons/3.svg" alt="" />
+                </span>
+                <div class="free_text gap-16">
+                  <h3>Standortbesichtigung</h3>
+                  <p class="mt-4">
+                    Lorem ipsum blandit blandit odio tellus fringilla eget
+                    elementum sollicitudin tortor est libero nec suspendisse
+                    purus est malesuada quam faucibus.
+                  </p>
+                </div>
+              </article>
+
+              <!-- Step 4 -->
+              <article class="absolute left-1330 top-72 z-20 w-330">
+                <div
+                  class="relative mb-32 flex size-80 items-center justify-center rounded-[28px] bg-white shadow-[0_15px_35px_rgba(0,0,0,0.08)]"
+                >
+                  <img src="./assets/icons/Logo-icon.svg" alt="" class="h-35" />
+                </div>
+
+                <span class="absolute right-85 top-23 z-[-1]">
+                  <img src="./assets/icons/4.svg" alt="" />
+                </span>
+                <div class="free_text gap-16">
+                  <h3>Standortbesichtigung</h3>
+                  <p class="mt-4">
+                    Lorem ipsum blandit blandit odio tellus fringilla eget
+                    elementum sollicitudin tortor est libero nec suspendisse
+                    purus est malesuada quam faucibus.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <!-- MObile View -->
+          <div class="xl:hidden grid md:grid-cols-2 gap-40 mt-50">
+            <article class="relative">
+              <div
+                class="relative mb-32 flex size-60 items-center justify-center rounded-[28px] sm:rounded-2xl bg-white shadow-[0_15px_35px_rgba(0,0,0,0.08)]"
+              >
+                <img
+                  src="./assets/icons/Logo-icon.svg"
+                  alt=""
+                  class="h-[clamp(1.75rem,1.6399rem+0.4516vw,2.1875rem)]"
+                />
+              </div>
+
+              <span
+                class="absolute right-45 -top-12 z-[-1] text-[180px] font-black leading-none text-[#003E8A]/5"
+              >
+                1
+              </span>
+              <div class="free_text gap-16">
+                <h3>Standortbesichtigung</h3>
+
+                <p class="mt-4">
+                  Lorem ipsum blandit blandit odio tellus fringilla eget
+                  elementum sollicitudin tortor est libero nec suspendisse purus
+                  est malesuada quam faucibus.
+                </p>
+              </div>
+            </article>
+            <article class="relative">
+              <div
+                class="relative mb-32 flex size-60 items-center justify-center rounded-[28px] sm:rounded-2xl bg-white shadow-[0_15px_35px_rgba(0,0,0,0.08)]"
+              >
+                <img
+                  src="./assets/icons/Logo-icon.svg"
+                  alt=""
+                  class="h-[clamp(1.75rem,1.6399rem+0.4516vw,2.1875rem)]"
+                />
+              </div>
+
+              <span
+                class="absolute right-45 -top-12 z-[-1] text-[180px] font-black leading-none text-[#003E8A]/5"
+              >
+                2
+              </span>
+              <div class="free_text gap-16">
+                <h3>Standortbesichtigung</h3>
+
+                <p class="mt-4">
+                  Lorem ipsum blandit blandit odio tellus fringilla eget
+                  elementum sollicitudin tortor est libero nec suspendisse purus
+                  est malesuada quam faucibus.
+                </p>
+              </div>
+            </article>
+            <article class="relative">
+              <div
+                class="relative mb-32 flex size-60 items-center justify-center rounded-[28px] sm:rounded-2xl bg-white shadow-[0_15px_35px_rgba(0,0,0,0.08)]"
+              >
+                <img
+                  src="./assets/icons/Logo-icon.svg"
+                  alt=""
+                  class="h-[clamp(1.75rem,1.6399rem+0.4516vw,2.1875rem)]"
+                />
+              </div>
+
+              <span
+                class="absolute right-45 -top-12 z-[-1] text-[180px] font-black leading-none text-[#003E8A]/5"
+              >
+                3
+              </span>
+              <div class="free_text gap-16">
+                <h3>Standortbesichtigung</h3>
+
+                <p class="mt-4 text-[18px] leading-[1.6] text-invert-Caption">
+                  Lorem ipsum blandit blandit odio tellus fringilla eget
+                  elementum sollicitudin tortor est libero nec suspendisse purus
+                  est malesuada quam faucibus.
+                </p>
+              </div>
+            </article>
+            <article class="relative">
+              <div
+                class="relative mb-32 flex size-60 items-center justify-center rounded-[28px] sm:rounded-2xl bg-white shadow-[0_15px_35px_rgba(0,0,0,0.08)]"
+              >
+                <img
+                  src="./assets/icons/Logo-icon.svg"
+                  alt=""
+                  class="h-[clamp(1.75rem,1.6399rem+0.4516vw,2.1875rem)]"
+                />
+              </div>
+
+              <span
+                class="absolute right-45 -top-12 z-[-1] text-[180px] font-black leading-none text-[#003E8A]/5"
+              >
+                4
+              </span>
+              <div class="free_text gap-16">
+                <h3>Standortbesichtigung</h3>
+
+                <p class="mt-4 text-[18px] leading-[1.6] text-invert-Caption">
+                  Lorem ipsum blandit blandit odio tellus fringilla eget
+                  elementum sollicitudin tortor est libero nec suspendisse purus
+                  est malesuada quam faucibus.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <img
+            src="./assets/icons/Homesvg3.svg"
+            alt=""
+            class="w-fit object-contain absolute h-[clamp(6.375rem,3.826rem+10.4575vw,16.375rem)] not-xl:top-[16%] xl:bottom-0 right-[5%] md:right-[8%] -z-1"
+          />
+        </div>
+      </section>
+
+      <!--  -->
+      <section class="py-sec">
+        <div class="container">
+          <div class="col">
+            <div class="free_text text-center">
+              <h2>Für alle Branchen und Privatkunden</h2>
+            </div>
+            <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-40">
+              <div
+                class="border border-bordercolor border_rounded p-24 flex flex-col gap-[clamp(1.5rem,1.1176rem+1.5686vw,3rem)]"
+              >
+                <div class="size-56 bg-primary rounded-lg p-12">
+                  <img src="./assets/icons/solutions1.svg" alt="" class="" />
+                </div>
+                <div
+                  class="flex flex-col gap-[clamp(1rem,0.6814rem+1.3072vw,2.25rem)] flex-1"
+                >
+                  <div class="free_text h-full">
+                    <h3>Wechselservice</h3>
+                    <p>
+                      Ein Wechsel zu Leeser & Will ist vollkommen nahtlos und
+                      bequem möglich. Zu Ihrem Wunschtermin _
+                    </p>
+                  </div>
+                  <a href="" class="btn-link">
+                    Mehr erfahren
+
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="transition-all duration-300"
+                    >
+                      <path
+                        d="M19 12H5"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 17L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 7L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div
+                class="border border-bordercolor border_rounded p-24 flex flex-col gap-[clamp(1.5rem,1.1176rem+1.5686vw,3rem)]"
+              >
+                <div class="size-54 bg-primary rounded-lg p-12">
+                  <img src="./assets/icons/solutions2.svg" alt="" class="" />
+                </div>
+                <div
+                  class="flex flex-col gap-[clamp(1rem,0.6814rem+1.3072vw,2.25rem)] flex-1"
+                >
+                  <div class="free_text h-full">
+                    <h3>Kontakt</h3>
+                    <p>
+                      Wir sind für Sie da_ Schnell, zuverlässig diskret. Rufen
+                      Sie uns an Oder schicken Sie uns eine Mail
+                    </p>
+                  </div>
+                  <a href="" class="btn-link">
+                    Mehr erfahren
+
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="transition-all duration-300"
+                    >
+                      <path
+                        d="M19 12H5"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 17L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 7L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div
+                class="border border-bordercolor border_rounded p-24 flex flex-col gap-[clamp(1.5rem,1.1176rem+1.5686vw,3rem)]"
+              >
+                <div class="size-56 bg-primary rounded-lg p-12">
+                  <img src="./assets/icons/solutions3.svg" alt="" class="" />
+                </div>
+                <div
+                  class="flex flex-col gap-[clamp(1rem,0.6814rem+1.3072vw,2.25rem)] flex-1"
+                >
+                  <div class="free_text h-full">
+                    <h3>Präventionsmaßnahmen</h3>
+                    <p>
+                      Hohe Reproduktionsraten vieler Schädlinge machen es
+                      schwierig, einen Befall nach Ausbruch in den Griff
+                    </p>
+                  </div>
+                  <a href="" class="btn-link">
+                    Mehr erfahren
+
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="transition-all duration-300"
+                    >
+                      <path
+                        d="M19 12H5"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 17L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 7L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div
+                class="border border-bordercolor border_rounded p-24 flex flex-col gap-[clamp(1.5rem,1.1176rem+1.5686vw,3rem)]"
+              >
+                <div class="size-56 bg-primary rounded-lg p-12">
+                  <img src="./assets/icons/solutions4.svg" alt="" class="" />
+                </div>
+                <div
+                  class="flex flex-col gap-[clamp(1rem,0.6814rem+1.3072vw,2.25rem)] flex-1"
+                >
+                  <div class="free_text h-full">
+                    <h3>Ursachenforschung</h3>
+                    <p>
+                      Wenn Schädlinge vermehrt auftreten, so hat dies Ursachen-
+                      Werden diese rofessionell identifiziert, kann der
+                    </p>
+                  </div>
+                  <a href="" class="btn-link">
+                    Mehr erfahren
+
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="transition-all duration-300"
+                    >
+                      <path
+                        d="M19 12H5"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 17L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 7L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div
+                class="border border-bordercolor border_rounded p-24 flex flex-col gap-[clamp(1.5rem,1.1176rem+1.5686vw,3rem)]"
+              >
+                <div class="size-56 bg-primary rounded-lg p-12">
+                  <img src="./assets/icons/solutions5.svg" alt="" class="" />
+                </div>
+                <div
+                  class="flex flex-col gap-[clamp(1rem,0.6814rem+1.3072vw,2.25rem)] flex-1"
+                >
+                  <div class="free_text h-full">
+                    <h3>Individuelle Bedarfsanalysen</h3>
+                    <p>
+                      ein Objekt gleicht dem anderen. eshalb gleicht auch kein
+                      ädlingsbefall dem anderen
+                    </p>
+                  </div>
+                  <a href="" class="btn-link">
+                    Mehr erfahren
+
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="transition-all duration-300"
+                    >
+                      <path
+                        d="M19 12H5"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 17L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 7L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div
+                class="border border-bordercolor border_rounded p-24 flex flex-col gap-[clamp(1.5rem,1.1176rem+1.5686vw,3rem)]"
+              >
+                <div class="size-56 bg-primary rounded-lg p-12">
+                  <img src="./assets/icons/solutions6.svg" alt="" class="" />
+                </div>
+                <div
+                  class="flex flex-col gap-[clamp(1rem,0.6814rem+1.3072vw,2.25rem)] flex-1"
+                >
+                  <div class="free_text h-full">
+                    <h3>Monitoring</h3>
+                    <p>
+                      Langfristige Konzepte zur Schädlingsbekämpfung greifen
+                      nicht ohne ein sorgfältiges Monitoring
+                    </p>
+                  </div>
+                  <a href="" class="btn-link">
+                    Mehr erfahren
+
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="transition-all duration-300"
+                    >
+                      <path
+                        d="M19 12H5"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 17L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 7L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div
+                class="border border-bordercolor border_rounded p-24 flex flex-col gap-[clamp(1.5rem,1.1176rem+1.5686vw,3rem)]"
+              >
+                <div class="size-56 bg-primary rounded-lg p-12">
+                  <img src="./assets/icons/solutions7.svg" alt="" class="" />
+                </div>
+                <div
+                  class="flex flex-col gap-[clamp(1rem,0.6814rem+1.3072vw,2.25rem)] flex-1"
+                >
+                  <div class="free_text h-full">
+                    <h3>Dokumentation</h3>
+                    <p>
+                      Eine lückenlose Dokumentation ist fur manche Branchen
+                      elemantar wichtig. Deshalb legen wir bei Leeser & Will .
+                    </p>
+                  </div>
+                  <a href="" class="btn-link">
+                    Mehr erfahren
+
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="transition-all duration-300"
+                    >
+                      <path
+                        d="M19 12H5"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 17L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 7L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div
+                class="border border-bordercolor border_rounded p-24 flex flex-col gap-[clamp(1.5rem,1.1176rem+1.5686vw,3rem)]"
+              >
+                <div class="size-56 bg-primary rounded-lg p-12">
+                  <img src="./assets/icons/solutions8.svg" alt="" class="" />
+                </div>
+                <div
+                  class="flex flex-col gap-[clamp(1rem,0.6814rem+1.3072vw,2.25rem)] flex-1"
+                >
+                  <div class="free_text h-full">
+                    <h3>Diskreter Service</h3>
+                    <p>
+                      Manche Kunden befürchten einen Imageschaden, wenn sie
+                      einen professionellen Schädlingsbekämpfer
+                    </p>
+                  </div>
+                  <a href="" class="btn-link">
+                    Mehr erfahren
+
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="transition-all duration-300"
+                    >
+                      <path
+                        d="M19 12H5"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 17L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 7L19 12"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <a href="" class="btn btn-primary mx-auto">Mehr laden</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section>
+        <div
+          class="min-h-600 py-sec bg-cover bg-center relative flex flex-col justify-center text-Invert-subheading"
+          style="
+            background-image: url(&quot;././assets/images/Schädlingsbekämpfung_CTA.webp&quot;);
+          "
+        >
+          <div class="container">
+            <div class="flex flex-col gap-40 md:gap-80">
+              <div class="col relative z-20">
+                <h2 class="text-white!">
+                  Machen Sie Ihr Schädlingsproblem zu unserem.
+                </h2>
+                <p class="max-w-xl">
+                  Ganz gleich, ob Sie mit einem akuten Schädlingsbefall zu
+                  kämpfen haben oder einen zuverlässigen Partner für die
+                  langfristige <br />
+                  Schädlingsbekämpfung suchen: Unsere IHK-geprüften
+                  Schädlingsbekämpfer stehen Ihnen zur Seite. <br />
+                  Kontaktieren Sie uns noch heute und erhalten Sie eine
+                  professionelle, auf Ihre Bedürfnisse zugeschnittene Beratung.
+                </p>
+              </div>
+              <div
+                class="flex flex-col md:flex-row gap-24 lg:gap-40 relative z-20"
+              >
+                <a href="" class="btn btn-secondary"
+                  >Sprechen Sie mit einem Experten</a
+                >
+                <a href="" class="btn btn-primary"
+                  >Vereinbaren Sie einen Inspektionstermin</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="overlay-dark"></div>
+        </div>
+      </section>
+
+      <!-- Form -->
+      <section class="my-sec" data-lw-section="contact-form">
+        <div class="container">
+          <div class="component">
+            <div class="grid xl:grid-cols-2 row">
+              <!-- Left Contact Information -->
+              <div class="col">
+                <!-- Section Title -->
+                <h2
+                  data-lw-heading-mask=""
+                  data-lw-orig-html="
+													Dringender Rückruf!												"
+                >
+                  Alles aus einer Hand
+                </h2>
+
+                <!-- only text -->
+                <div class="free_text">
+                  <p>Schädlinge entdeckt oder Vorbeugung gewünscht?</p>
+                  <p>
+                    Ein Kratzen in der Wand, Kot im Vorratsschrank oder eine
+                    Spur am Fenster. Solche Hinweise sind oft erste Anzeichen
+                    für ein größeres Problem.
+                  </p>
+                  <p>
+                    Mit unserem Full-Service-Angebot erhalten Sie alles aus
+                    einer Hand. Wir prüfen die Lage vor Ort, bekämpfen den
+                    Befall und führen abschließende Kontrollen durch. Auf Wunsch
+                    richten wir ein Monitoring ein und zeigen Ihnen, wie Sie
+                    einem neuen Befall vorbeugen.
+                  </p>
+                  <p>
+                    Schreiben Sie uns über das Kontaktformular oder rufen Sie
+                    uns an. Wir besprechen Ihr Anliegen und vereinbaren bei
+                    Bedarf einen Termin vor Ort.
+                  </p>
+                  <p>Ein Anruf. Ein Ansprechpartner. Ein Plan.</p>
+                  <p>Privat oder gewerblich, deutschlandweit!</p>
+                </div>
+
+                <!-- Email -->
+                <div class="free_text" data-lw-contact-item="" style="">
+                  <p class="text-black">Direkter E-Mail-Kontakt</p>
+
+                  <p>
+                    <a href="mailto:buero@leeser-will.de" target="_self">
+                      buero@leeser-will.de
+                    </a>
+                  </p>
+                </div>
+
+                <!-- Phone -->
+                <div class="free_text" data-lw-contact-item="" style="">
+                  <p class="text-black">Kostenlose 24/7 Notfall-Hotline</p>
+
+                  <p>
+                    <a href="tel:+498003304286" target="_self">
+                      0800 33 04 286
+                    </a>
+                  </p>
+                </div>
+
+                <!-- Service Number -->
+                <div class="free_text" data-lw-contact-item="" style="">
+                  <p class="text-black">Verwaltung Mönchengladbach</p>
+
+                  <p>
+                    <a href="/schaedlingsbekaempfung/" target="_self">
+                      02166 – 67 000 60
+                    </a>
+                  </p>
+                </div>
+              </div>
+
+              <!-- Right Contact Form -->
+              <div class="free_text" data-lw-contact-form="" style="">
+                <div
+                  class="wpcf7 js"
+                  id="wpcf7-f5003-p24-o1"
+                  lang="de-DE"
+                  dir="ltr"
+                  data-wpcf7-id="5003"
+                >
+                  <div class="screen-reader-response">
+                    <p role="status" aria-live="polite" aria-atomic="true"></p>
+                    <ul></ul>
+                  </div>
+                  <form
+                    action="/informationen/#wpcf7-f5003-p24-o1"
+                    method="post"
+                    class="wpcf7-form init"
+                    aria-label="Kontaktformular"
+                    novalidate="novalidate"
+                    data-status="init"
+                  >
+                    <div class="hidden-fields-container">
+                      <input type="hidden" name="_wpcf7" value="5003" /><input
+                        type="hidden"
+                        name="_wpcf7_version"
+                        value="6.2.6"
+                      /><input
+                        type="hidden"
+                        name="_wpcf7_locale"
+                        value="de_DE"
+                      /><input
+                        type="hidden"
+                        name="_wpcf7_unit_tag"
+                        value="wpcf7-f5003-p24-o1"
+                      /><input
+                        type="hidden"
+                        name="_wpcf7_container_post"
+                        value="24"
+                      /><input
+                        type="hidden"
+                        name="_wpcf7_posted_data_hash"
+                        value=""
+                      />
+                    </div>
+                    <div class="ser-from-subject">
+                      <div class="form-group">
+                        <label for="your-name">Ihr Name <span>*</span></label>
+                        <span
+                          class="wpcf7-form-control-wrap"
+                          data-name="your-name"
+                          ><input
+                            size="40"
+                            maxlength="400"
+                            class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required"
+                            id="your-name"
+                            aria-required="true"
+                            aria-invalid="false"
+                            placeholder="Klaus Mustermann"
+                            value=""
+                            type="text"
+                            name="your-name"
+                        /></span>
+                      </div>
+
+                      <div class="form-group">
+                        <label for="your-phone"
+                          >Telefonnummer <span>*</span></label
+                        >
+                        <span
+                          class="wpcf7-form-control-wrap"
+                          data-name="your-phone"
+                          ><input
+                            size="40"
+                            maxlength="400"
+                            class="wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel"
+                            id="your-phone"
+                            aria-required="true"
+                            aria-invalid="false"
+                            placeholder="01234 – 567890"
+                            value=""
+                            type="tel"
+                            name="your-phone"
+                        /></span>
+                      </div>
+
+                      <div class="form-group">
+                        <label for="your-email"
+                          >E-Mail-Adresse <span>*</span></label
+                        >
+                        <span
+                          class="wpcf7-form-control-wrap"
+                          data-name="your-email"
+                          ><input
+                            size="40"
+                            maxlength="400"
+                            class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email"
+                            id="your-email"
+                            aria-required="true"
+                            aria-invalid="false"
+                            placeholder="klaus@mustermann.de"
+                            value=""
+                            type="email"
+                            name="your-email"
+                        /></span>
+                      </div>
+
+                      <div class="form-group">
+                        <label for="your-subject">Betreff <span>*</span></label>
+                        <span
+                          class="wpcf7-form-control-wrap"
+                          data-name="your-subject"
+                          ><select
+                            class="wpcf7-form-control wpcf7-select wpcf7-validates-as-required"
+                            id="your-subject"
+                            aria-required="true"
+                            aria-invalid="false"
+                            name="your-subject"
+                          >
+                            <option value="">Bitte auswählen</option>
+                            <option value="Dringender Rückruf">
+                              Dringender Rückruf
+                            </option>
+                            <option value="Angebotsanfrage">
+                              Angebotsanfrage
+                            </option>
+                            <option value="Ameisenbekämpfung">
+                              Ameisenbekämpfung
+                            </option>
+                            <option value="Wespenbekämpfung">
+                              Wespenbekämpfung
+                            </option>
+                            <option value="Schadnagerbekämpfung">
+                              Schadnagerbekämpfung
+                            </option>
+                          </select></span
+                        >
+                      </div>
+
+                      <div class="form-group">
+                        <label for="your-message"
+                          >Beschreiben Sie kurz Ihre Anforderungen.</label
+                        >
+                        <span
+                          class="wpcf7-form-control-wrap"
+                          data-name="your-message"
+                        >
+                          <textarea
+                            cols="40"
+                            rows="5"
+                            maxlength="2000"
+                            class="wpcf7-form-control wpcf7-textarea"
+                            id="your-message"
+                            aria-invalid="false"
+                            placeholder="Beschreiben Sie kurz Ihr Anliegen"
+                            name="your-message"
+                          ></textarea>
+                        </span>
+                      </div>
+
+                      <div class="form-checkbox">
+                        <span
+                          class="wpcf7-form-control-wrap"
+                          data-name="privacy-consent"
+                          ><span class="wpcf7-form-control wpcf7-acceptance"
+                            ><span class="wpcf7-list-item"
+                              ><label
+                                ><input
+                                  type="checkbox"
+                                  name="privacy-consent"
+                                  value="1"
+                                  aria-invalid="false"
+                                /><span class="wpcf7-list-item-label"
+                                  >Hiermit nehme ich die
+                                  <a href="https://happy42day.de/datenschutz/"
+                                    >Datenschutzerklärung</a
+                                  >
+                                  der Leeser &amp; Will Schädlingsbekämpfung
+                                  GmbH zur Kenntnis und stimme dieser zu.*</span
+                                ></label
+                              ></span
+                            ></span
+                          ></span
+                        >
+                      </div>
+                      <!-- <span
+                        class="wpcf7-form-control-wrap kc_captcha gform-theme__disable-reset"
+                        style="margin-bottom: 0px"
+                        data-name="kc_captcha"
+                      >
+                        <span class="wpcf7-form-control wpcf7-cf7ic"
+                          ><span
+                            class="captcha-image cf7ic-style1"
+                            style="border: none"
+                            ><span class="cf7ic_instructions" style=""
+                              >Bitte weisen Sie nach, dass Sie ein Mensch sind,
+                              indem Sie
+                              <span style="">den Baum</span> klicken<button
+                                tabindex="0"
+                                class="ai1ic_screenreader"
+                                aria-label="Screen Reader Anleitung: Bitte beweisen Sie, dass Sie Menschlicher sind, indem Sie den richtigen Ton aus den Radiotasten unten auswählen, drücken Sie jetzt die Eingabe- oder Leertaste, um diesen Ton zu hören, und fahren Sie dann mit den Optionsfeldern unten fort."
+                                title="Screen Reader Anleitung: Bitte beweisen Sie, dass Sie Menschlicher sind, indem Sie den richtigen Ton aus den Radiotasten unten auswählen, drücken Sie jetzt die Eingabe- oder Leertaste, um diesen Ton zu hören, und fahren Sie dann mit den Optionsfeldern unten fort."
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="20"
+                                  height="20"
+                                  aria-hidden="true"
+                                  viewBox="0 0 512 512"
+                                >
+                                  <path
+                                    fill="black"
+                                    d="M256 48a208 208 0 110 416 208 208 0 010-416m0-40a248 248 0 100 496 248 248 0 000-496zm0 56a192 192 0 100 384 192 192 0 000-384zm0 44a36 36 0 110 72 36 36 0 010-72zm118 98c-29 7-56 13-82 16 0 101 12 123 25 155a18 18 0 11-34 14c-9-23-17-41-22-79h-10c-5 38-13 56-22 79a18 18 0 11-34-14c13-32 25-54 25-155-26-3-53-9-82-16a16 16 0 118-31c96 23 124 23 220 0a16 16 0 118 31z"
+                                  ></path>
+                                </svg></button></span
+                            ><span class="cf7ic-icon-wrapper" style=""
+                              ><label style=""
+                                ><input
+                                  type="radio"
+                                  aria-label="Drücken Sie P, um den Ton dieses Optionsfeldes abzuspielen."
+                                  name="kc_captcha"
+                                  value="5938da12fd3640b59c365bf85eff5a6f837b665ea5be6b518f9fc88eafc53523" /><i
+                                  class="fa fa-flag"
+                                ></i></label
+                              ><label style=""
+                                ><input
+                                  type="radio"
+                                  aria-label="Drücken Sie P, um den Ton dieses Optionsfeldes abzuspielen."
+                                  name="kc_captcha"
+                                  value="60bed243170503c3be363e34c1e5dbb1cd8336ea249f8ef4a3a0d1f31fb6217f" /><i
+                                  class="fa fa-tree"
+                                ></i></label
+                              ><label style=""
+                                ><input
+                                  type="radio"
+                                  aria-label="Drücken Sie P, um den Ton dieses Optionsfeldes abzuspielen."
+                                  name="kc_captcha"
+                                  value="c89bba1594e0584d9cc581fc98bc65beecf205fc6092d59beff6b5a6c3a620df" /><i
+                                  class="fa fa-car"
+                                ></i></label
+                              ><span aria-hidden="true" class="ai1ic-fields">
+                                <input
+                                  type="hidden"
+                                  name="cf7ic_exists"
+                                  value="true" />
+                                <input
+                                  type="hidden"
+                                  name="kc_key"
+                                  value="ncqezW21T9vhjVhKi2DC" /></span
+                            ></span>
+                          </span>
+                        </span>
+                      </span> -->
+                      <input
+                        class="wpcf7-form-control wpcf7-submit has-spinner"
+                        type="submit"
+                        value="Nachricht senden →"
+                        disabled=""
+                      /><span class="wpcf7-spinner"></span>
+                      <div class="form-features">
+                        <div class="form-feature">
+                          <svg
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M20 6.5L9 17.5L4 12.5"
+                              stroke="#323232"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+
+                          <span>Antwort innerhalb von 24 h</span>
+                        </div>
+
+                        <div class="form-feature">
+                          <svg
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M20 6.5L9 17.5L4 12.5"
+                              stroke="#323232"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+
+                          <span>Vor-Ort-Beratung möglich</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="wpcf7-response-output" aria-hidden="true"></div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--  -->
+      <section class="py-sec">
+        <div class="container">
+          <div class="component">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-80">
+              <div class="lg:col-span-2 col justify-center">
+                <h2>Warum Leeser & Will? Wir haben 2 Ziele!</h2>
+                <div class="free_text">
+                  <p>
+                    Seit über 75 Jahren verfolgen wir von Leeser & Will nur zwei
+                    Ziele:
+                  </p>
+                  <ol>
+                    <li>Ziel: Sie sollen zufrieden mit uns sein!</li>
+                    <li>
+                      Ziel: Ihr Anliegen bearbeiten wir kompetent, schnell und
+                      zuverlässig!
+                    </li>
+                  </ol>
+                  <p>
+                    Deshalb vertrauen zahlreiche Privat- und Geschäftskunden aus
+                    dem gesamten Bundesgebiet auf unsere Fachkompetenz und
+                    unseren Service.
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-col items-center justify-center gap-40">
+                <div class="relative h-fit w-full">
+                  <img
+                    src="./assets/images/uber3.webp"
+                    alt=""
+                    class="w-full h-full object-cover object-center"
+                    style="
+                      mask: url(&quot;./assets/icons/Shape4.svg&quot;) center /
+                        100% 100% no-repeat;
+                      -webkit-mask: url(&quot;./assets/icons/Shape4.svg&quot;)
+                        center / 100% 100% no-repeat;
+                    "
+                  />
+                  <img
+                    src="./assets/icons/Customer2.1.svg"
+                    alt=""
+                    class="absolute h-[clamp(3.3125rem,3.1691rem+0.5882vw,3.875rem)] -top-[clamp(3.3125rem,3.1691rem+0.5882vw,3.875rem)] not-md:-translate-x-1/2 not-md:left-1/2 xl:left-[-4%] size-fit"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Image Gallary -->
+      <section class="my-sec">
+        <div class="container">
+          <div class="component">
+            <div class="col">
+              <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+
+              <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-40">
+                <div
+                  class="relative border_rounded border border-bordercolor p-24 flex flex-col gap-24 md:gap-40"
+                >
+                  <!-- Card link: covers the whole card; the expand button sits above it -->
+                  <a
+                    href="#"
+                    aria-label="Lorem ipsum leo"
+                    class="absolute inset-0 z-1 rounded-[inherit]"
+                  ></a>
+
+                  <div class="rounded-lg h-250 overflow-hidden relative">
+                    <img
+                      src="./assets/images/Schädlingsbekämpfung_G1.webp"
+                      alt="Gallery image"
+                      class="size-full object-cover object-center"
+                    />
+
+                    <!-- SVG Click Button -->
+                    <button
+                      type="button"
+                      data-open-lightbox="0"
+                      aria-label="Expand image"
+                      class="absolute bg-white size-36 bottom-8 right-8 z-10 rounded-lg p-6 flex items-center justify-center cursor-pointer"
+                    >
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M14 10L21 3M21 9V3H15M10 14L3 21M3 15L3 21H9"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke="#005995"
+                        />
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="free_text flex-1">
+                    <h3>Eichenprozessionsspinner (EPS)</h3>
+                  </div>
+                </div>
+                <div
+                  class="relative border_rounded border border-bordercolor p-24 flex flex-col gap-24 md:gap-40"
+                >
+                  <!-- Card link: covers the whole card; the expand button sits above it -->
+                  <a
+                    href="#"
+                    aria-label="Lorem ipsum leo"
+                    class="absolute inset-0 z-1 rounded-[inherit]"
+                  ></a>
+
+                  <div class="rounded-lg h-250 overflow-hidden relative">
+                    <img
+                      src="./assets/images/Schädlingsbekämpfung_G2.webp"
+                      alt="Gallery image"
+                      class="size-full object-cover object-center"
+                    />
+
+                    <!-- SVG Click Button -->
+                    <button
+                      type="button"
+                      data-open-lightbox="0"
+                      aria-label="Expand image"
+                      class="absolute bg-white size-36 bottom-8 right-8 z-10 rounded-lg p-6 flex items-center justify-center cursor-pointer"
+                    >
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M14 10L21 3M21 9V3H15M10 14L3 21M3 15L3 21H9"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke="#005995"
+                        />
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="free_text flex-1">
+                    <h3>Deutsche Schabe</h3>
+                  </div>
+                </div>
+                <div
+                  class="relative border_rounded border border-bordercolor p-24 flex flex-col gap-24 md:gap-40"
+                >
+                  <!-- Card link: covers the whole card; the expand button sits above it -->
+                  <a
+                    href="#"
+                    aria-label="Lorem ipsum leo"
+                    class="absolute inset-0 z-1 rounded-[inherit]"
+                  ></a>
+
+                  <div class="rounded-lg h-250 overflow-hidden relative">
+                    <img
+                      src="./assets/images/Schädlingsbekämpfung_G3.webp"
+                      alt="Gallery image"
+                      class="size-full object-cover object-center"
+                    />
+
+                    <!-- SVG Click Button -->
+                    <button
+                      type="button"
+                      data-open-lightbox="0"
+                      aria-label="Expand image"
+                      class="absolute bg-white size-36 bottom-8 right-8 z-10 rounded-lg p-6 flex items-center justify-center cursor-pointer"
+                    >
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M14 10L21 3M21 9V3H15M10 14L3 21M3 15L3 21H9"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke="#005995"
+                        />
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="free_text flex-1">
+                    <h3>Deutsche Wespe</h3>
+                  </div>
+                </div>
+                <div
+                  class="relative border_rounded border border-bordercolor p-24 flex flex-col gap-24 md:gap-40"
+                >
+                  <!-- Card link: covers the whole card; the expand button sits above it -->
+                  <a
+                    href="#"
+                    aria-label="Lorem ipsum leo"
+                    class="absolute inset-0 z-1 rounded-[inherit]"
+                  ></a>
+
+                  <div class="rounded-lg h-250 overflow-hidden relative">
+                    <img
+                      src="./assets/images/Schädlingsbekämpfung_G4.webp"
+                      alt="Gallery image"
+                      class="size-full object-cover object-center"
+                    />
+
+                    <!-- SVG Click Button -->
+                    <button
+                      type="button"
+                      data-open-lightbox="0"
+                      aria-label="Expand image"
+                      class="absolute bg-white size-36 bottom-8 right-8 z-10 rounded-lg p-6 flex items-center justify-center cursor-pointer"
+                    >
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M14 10L21 3M21 9V3H15M10 14L3 21M3 15L3 21H9"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke="#005995"
+                        />
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="free_text flex-1">
+                    <h3>Hausmaus</h3>
+                  </div>
+                </div>
+                <div
+                  class="relative border_rounded border border-bordercolor p-24 flex flex-col gap-24 md:gap-40"
+                >
+                  <!-- Card link: covers the whole card; the expand button sits above it -->
+                  <a
+                    href="#"
+                    aria-label="Lorem ipsum leo"
+                    class="absolute inset-0 z-1 rounded-[inherit]"
+                  ></a>
+
+                  <div class="rounded-lg h-250 overflow-hidden relative">
+                    <img
+                      src="./assets/images/Schädlingsbekämpfung_G5.webp"
+                      alt="Gallery image"
+                      class="size-full object-cover object-center"
+                    />
+
+                    <!-- SVG Click Button -->
+                    <button
+                      type="button"
+                      data-open-lightbox="0"
+                      aria-label="Expand image"
+                      class="absolute bg-white size-36 bottom-8 right-8 z-10 rounded-lg p-6 flex items-center justify-center cursor-pointer"
+                    >
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M14 10L21 3M21 9V3H15M10 14L3 21M3 15L3 21H9"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke="#005995"
+                        />
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="free_text flex-1">
+                    <h3>Silberfischchen</h3>
+                  </div>
+                </div>
+                <div
+                  class="relative border_rounded border border-bordercolor p-24 flex flex-col gap-24 md:gap-40"
+                >
+                  <!-- Card link: covers the whole card; the expand button sits above it -->
+                  <a
+                    href="#"
+                    aria-label="Lorem ipsum leo"
+                    class="absolute inset-0 z-1 rounded-[inherit]"
+                  ></a>
+
+                  <div class="rounded-lg h-250 overflow-hidden relative">
+                    <img
+                      src="./assets/images/Schädlingsbekämpfung_G6.webp"
+                      alt="Gallery image"
+                      class="size-full object-cover object-center"
+                    />
+
+                    <!-- SVG Click Button -->
+                    <button
+                      type="button"
+                      data-open-lightbox="0"
+                      aria-label="Expand image"
+                      class="absolute bg-white size-36 bottom-8 right-8 z-10 rounded-lg p-6 flex items-center justify-center cursor-pointer"
+                    >
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M14 10L21 3M21 9V3H15M10 14L3 21M3 15L3 21H9"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke="#005995"
+                        />
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="free_text flex-1">
+                    <h3>Wanderratte</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Q&A -->
+      <section class="py-sec">
+        <div class="container">
+          <div class="row xl:not-3xl:gap-40! grid xl:grid-cols-[1.1fr_1fr]">
+            <div class="flex flex-col gap-40">
+              <div class="free_text">
+                <h2>Häufige Fragen zur Schädlingsbekämpfung</h2>
+                <p>
+                  Haben Sie Fragen, bevor Sie einen Schädlingsbekämpfungsdienst
+                  beauftragen? Hier finden Sie klare Antworten zu Sicherheit und
+                  Kosten der Behandlung, zu Inspektionen und Terminen sowie
+                  dazu, was Sie vor dem Besuch unseres Teams bei Ihnen zu Hause
+                  oder in Ihrem Betrieb erwartet.
+                </p>
+              </div>
+              <div
+                class="h-fit not-xl:h-[clamp(17.5rem,12.0196rem+22.4837vw,39rem)] border_rounded overflow-hidden relative"
+              >
+                <img
+                  src="./assets/images/SchädlingsbekämpfungQ&A.webp"
+                  alt=""
+                  class="w-full h-fit object-cover"
+                />
+                <img
+                  src="https://happy42day.de/wp-content/uploads/2026/10/KI-generiert.svg"
+                  alt=""
+                  class="wm_wrapper"
+                />
+              </div>
+            </div>
+            <div class="free_text no-disc">
+              <ul x-data="{ active: 1 }" class="flex flex-col gap-24 md:gap-40">
+                <li class="border-b-2 border-primary/20 pb-24">
+                  <button
+                    @click="active = active === 1 ? 0 : 1"
+                    class="w-full flex items-center justify-between gap-16 text-left"
+                  >
+                    <h3 class="text-primary! not-lg:text-2xl">
+                      Wie schnell können Sie für eine Schädlingsbekämpfung
+                      vorbeikommen?
+                    </h3>
+
+                    <svg
+                      class="shrink-0 transition-all duration-300"
+                      :class="active === 1 ? 'rotate-180' : ''"
+                      width="24"
+                      height="26"
+                      viewBox="0 0 24 26"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M6.2039 11.1157C5.86312 10.8002 5.33686 10.8002 4.99608 11.1157L4.70442 11.3857C4.32445 11.7376 4.32445 12.3384 4.70441 12.6902L11.3961 18.8861C11.7369 19.2017 12.2631 19.2017 12.6039 18.8861L19.2956 12.6901C19.6755 12.3383 19.6755 11.7375 19.2956 11.3856L19.0039 11.1156C18.6631 10.8001 18.1369 10.8001 17.7961 11.1156L12 16.4823L6.2039 11.1157Z"
+                        fill="#FF6000"
+                      />
+                    </svg>
+                  </button>
+
+                  <div
+                    class="overflow-hidden"
+                    x-init="$el.style.height = active === 1 ? $el.scrollHeight + 'px' : '0px'"
+                    x-effect="$el.style.height = active === 1 ? $el.scrollHeight + 'px' : '0px'"
+                    style="height: 0; transition: height 0.5s ease"
+                  >
+                    <div class="pt-24 paragraph">
+                      <p>
+                        Je nach Standort und Zeitplan ist möglicherweise ein
+                        Service am selben Tag verfügbar. Wenn Sie ein dringendes
+                        Schädlingsproblem haben, rufen Sie bitte so früh wie
+                        möglich an, damit unser Team Ihnen helfen kann, den
+                        schnellstmöglichen Termin zu finden.
+                      </p>
+                    </div>
+                  </div>
+                </li>
+                <li class="border-b-2 border-primary/20 pb-24">
+                  <button
+                    @click="active = active === 2 ? 0 : 2"
+                    class="w-full flex items-center justify-between gap-16 text-left"
+                  >
+                    <h3 class="text-primary! not-lg:text-2xl">
+                      Ist Schädlingsbekämpfung sicher für Kinder und Haustiere?
+                    </h3>
+
+                    <svg
+                      class="shrink-0 transition-all duration-300"
+                      :class="active === 2 ? 'rotate-180' : ''"
+                      width="24"
+                      height="26"
+                      viewBox="0 0 24 26"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M6.2039 11.1157C5.86312 10.8002 5.33686 10.8002 4.99608 11.1157L4.70442 11.3857C4.32445 11.7376 4.32445 12.3384 4.70441 12.6902L11.3961 18.8861C11.7369 19.2017 12.2631 19.2017 12.6039 18.8861L19.2956 12.6901C19.6755 12.3383 19.6755 11.7375 19.2956 11.3856L19.0039 11.1156C18.6631 10.8001 18.1369 10.8001 17.7961 11.1156L12 16.4823L6.2039 11.1157Z"
+                        fill="#FF6000"
+                      />
+                    </svg>
+                  </button>
+
+                  <div
+                    class="overflow-hidden"
+                    x-init="$el.style.height = active === 2 ? $el.scrollHeight + 'px' : '0px'"
+                    x-effect="$el.style.height = active === 2 ? $el.scrollHeight + 'px' : '0px'"
+                    style="height: 0; transition: height 0.5s ease"
+                  >
+                    <div class="pt-24">
+                      <p>
+                        Je nach Standort und Zeitplan ist möglicherweise ein
+                        Service am selben Tag verfügbar. Wenn Sie ein dringendes
+                        Schädlingsproblem haben, rufen Sie bitte so früh wie
+                        möglich an, damit unser Team Ihnen helfen kann, den
+                        schnellstmöglichen Termin zu finden.
+                      </p>
+                    </div>
+                  </div>
+                </li>
+                <li class="border-b-2 border-primary/20 pb-24">
+                  <button
+                    @click="active = active === 3 ? 0 : 3"
+                    class="w-full flex items-center justify-between gap-16 text-left"
+                  >
+                    <h3 class="text-primary! not-lg:text-2xl">
+                      Muss ich während der Behandlung mein Zuhause verlassen?
+                    </h3>
+
+                    <svg
+                      class="shrink-0 transition-all duration-300"
+                      :class="active === 3 ? 'rotate-180' : ''"
+                      width="24"
+                      height="26"
+                      viewBox="0 0 24 26"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M6.2039 11.1157C5.86312 10.8002 5.33686 10.8002 4.99608 11.1157L4.70442 11.3857C4.32445 11.7376 4.32445 12.3384 4.70441 12.6902L11.3961 18.8861C11.7369 19.2017 12.2631 19.2017 12.6039 18.8861L19.2956 12.6901C19.6755 12.3383 19.6755 11.7375 19.2956 11.3856L19.0039 11.1156C18.6631 10.8001 18.1369 10.8001 17.7961 11.1156L12 16.4823L6.2039 11.1157Z"
+                        fill="#FF6000"
+                      />
+                    </svg>
+                  </button>
+
+                  <div
+                    class="overflow-hidden"
+                    x-init="$el.style.height = active === 3 ? $el.scrollHeight + 'px' : '0px'"
+                    x-effect="$el.style.height = active === 3 ? $el.scrollHeight + 'px' : '0px'"
+                    style="height: 0; transition: height 0.5s ease"
+                  >
+                    <div class="pt-24">
+                      <p>
+                        Je nach Standort und Zeitplan ist möglicherweise ein
+                        Service am selben Tag verfügbar. Wenn Sie ein dringendes
+                        Schädlingsproblem haben, rufen Sie bitte so früh wie
+                        möglich an, damit unser Team Ihnen helfen kann, den
+                        schnellstmöglichen Termin zu finden.
+                      </p>
+                    </div>
+                  </div>
+                </li>
+                <li class="border-b-2 border-primary/20 pb-24">
+                  <button
+                    @click="active = active === 4 ? 0 : 4"
+                    class="w-full flex items-center justify-between gap-16 text-left"
+                  >
+                    <h3 class="text-primary! not-lg:text-2xl">
+                      Bieten Sie einmalige sowie wiederkehrende
+                      Schädlingsbekämpfung an?
+                    </h3>
+
+                    <svg
+                      class="shrink-0 transition-all duration-300"
+                      :class="active === 4 ? 'rotate-180' : ''"
+                      width="24"
+                      height="26"
+                      viewBox="0 0 24 26"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M6.2039 11.1157C5.86312 10.8002 5.33686 10.8002 4.99608 11.1157L4.70442 11.3857C4.32445 11.7376 4.32445 12.3384 4.70441 12.6902L11.3961 18.8861C11.7369 19.2017 12.2631 19.2017 12.6039 18.8861L19.2956 12.6901C19.6755 12.3383 19.6755 11.7375 19.2956 11.3856L19.0039 11.1156C18.6631 10.8001 18.1369 10.8001 17.7961 11.1156L12 16.4823L6.2039 11.1157Z"
+                        fill="#FF6000"
+                      />
+                    </svg>
+                  </button>
+
+                  <div
+                    class="overflow-hidden"
+                    x-init="$el.style.height = active === 4 ? $el.scrollHeight + 'px' : '0px'"
+                    x-effect="$el.style.height = active === 4 ? $el.scrollHeight + 'px' : '0px'"
+                    style="height: 0; transition: height 0.5s ease"
+                  >
+                    <div class="pt-24">
+                      <p>
+                        Je nach Standort und Zeitplan ist möglicherweise ein
+                        Service am selben Tag verfügbar. Wenn Sie ein dringendes
+                        Schädlingsproblem haben, rufen Sie bitte so früh wie
+                        möglich an, damit unser Team Ihnen helfen kann, den
+                        schnellstmöglichen Termin zu finden.
+                      </p>
+                    </div>
+                  </div>
+                </li>
+                <li class="border-b-2 border-primary/20 pb-24">
+                  <button
+                    @click="active = active === 5 ? 0 : 5"
+                    class="w-full flex items-center justify-between gap-16 text-left"
+                  >
+                    <h3 class="text-primary! not-lg:text-2xl">
+                      Wie viel kostet Schädlingsbekämpfung?
+                    </h3>
+
+                    <svg
+                      class="shrink-0 transition-all duration-300"
+                      :class="active === 5 ? 'rotate-180' : ''"
+                      width="24"
+                      height="26"
+                      viewBox="0 0 24 26"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M6.2039 11.1157C5.86312 10.8002 5.33686 10.8002 4.99608 11.1157L4.70442 11.3857C4.32445 11.7376 4.32445 12.3384 4.70441 12.6902L11.3961 18.8861C11.7369 19.2017 12.2631 19.2017 12.6039 18.8861L19.2956 12.6901C19.6755 12.3383 19.6755 11.7375 19.2956 11.3856L19.0039 11.1156C18.6631 10.8001 18.1369 10.8001 17.7961 11.1156L12 16.4823L6.2039 11.1157Z"
+                        fill="#FF6000"
+                      />
+                    </svg>
+                  </button>
+
+                  <div
+                    class="overflow-hidden"
+                    x-init="$el.style.height = active === 5 ? $el.scrollHeight + 'px' : '0px'"
+                    x-effect="$el.style.height = active === 5 ? $el.scrollHeight + 'px' : '0px'"
+                    style="height: 0; transition: height 0.5s ease"
+                  >
+                    <div class="pt-24">
+                      <p>
+                        Je nach Standort und Zeitplan ist möglicherweise ein
+                        Service am selben Tag verfügbar. Wenn Sie ein dringendes
+                        Schädlingsproblem haben, rufen Sie bitte so früh wie
+                        möglich an, damit unser Team Ihnen helfen kann, den
+                        schnellstmöglichen Termin zu finden.
+                      </p>
+                    </div>
+                  </div>
+                </li>
+                <li class="pb-24">
+                  <button
+                    @click="active = active === 6 ? 0 : 6"
+                    class="w-full flex items-center justify-between gap-16 text-left"
+                  >
+                    <h3 class="text-primary! not-lg:text-2xl">
+                      Was sollte ich tun, bevor der Techniker eintrifft?
+                    </h3>
+
+                    <svg
+                      class="shrink-0 transition-all duration-300"
+                      :class="active === 6 ? 'rotate-180' : ''"
+                      width="24"
+                      height="26"
+                      viewBox="0 0 24 26"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M6.2039 11.1157C5.86312 10.8002 5.33686 10.8002 4.99608 11.1157L4.70442 11.3857C4.32445 11.7376 4.32445 12.3384 4.70441 12.6902L11.3961 18.8861C11.7369 19.2017 12.2631 19.2017 12.6039 18.8861L19.2956 12.6901C19.6755 12.3383 19.6755 11.7375 19.2956 11.3856L19.0039 11.1156C18.6631 10.8001 18.1369 10.8001 17.7961 11.1156L12 16.4823L6.2039 11.1157Z"
+                        fill="#FF6000"
+                      />
+                    </svg>
+                  </button>
+
+                  <div
+                    class="overflow-hidden"
+                    x-init="$el.style.height = active === 6 ? $el.scrollHeight + 'px' : '0px'"
+                    x-effect="$el.style.height = active === 6 ? $el.scrollHeight + 'px' : '0px'"
+                    style="height: 0; transition: height 0.5s ease"
+                  >
+                    <div class="pt-24">
+                      <p>
+                        Je nach Standort und Zeitplan ist möglicherweise ein
+                        Service am selben Tag verfügbar. Wenn Sie ein dringendes
+                        Schädlingsproblem haben, rufen Sie bitte so früh wie
+                        möglich an, damit unser Team Ihnen helfen kann, den
+                        schnellstmöglichen Termin zu finden.
+                      </p>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="sticky bottom-16 z-40 w-fit mx-auto px-24 my-40">
+      <div class="flex justify-center">
+        <nav
+          aria-label="Schnellkontakt"
+          class="p-24 not-sm:w-full flex justify-around gap-40 rounded-full bg-white/10 backdrop-blur-lg border border-white/20 shadow-[0_8px_32px_rgba(0,0,0,0.12)]"
+        >
+          <a
+            href="tel:+49000000000"
+            class="btn btn-primary"
+            aria-label="Telefon"
+          >
+            <span class="hidden sm:block">Telefon</span>
+            <svg
+              class="sm:hidden"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M10.8559 13.1444C9.6859 11.9744 8.8039 10.6644 8.2179 9.33536C8.0939 9.05436 8.1669 8.72536 8.3839 8.50836L9.2029 7.69036C9.8739 7.01936 9.8739 6.07036 9.2879 5.48436L8.1139 4.31036C7.3329 3.52936 6.0669 3.52936 5.2859 4.31036L4.6339 4.96236C3.8929 5.70336 3.5839 6.77236 3.7839 7.83236C4.2779 10.4454 5.7959 13.3064 8.2449 15.7554C10.6939 18.2044 13.5549 19.7224 16.1679 20.2164C17.2279 20.4164 18.2969 20.1074 19.0379 19.3664L19.6889 18.7154C20.4699 17.9344 20.4699 16.6684 19.6889 15.8874L18.5159 14.7144C17.9299 14.1284 16.9799 14.1284 16.3949 14.7144L15.4919 15.6184C15.2749 15.8354 14.9459 15.9084 14.6649 15.7844C13.3359 15.1974 12.0259 14.3144 10.8559 13.1444Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+
+          <a href="#kontakt" class="btn btn-primary" aria-label="Kontakt">
+            <span class="hidden sm:block">Kontakt</span>
+            <svg
+              class="sm:hidden"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M6.99805 16.5022H10.9997"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M17.5025 15.5635L15.6261 17.4399L14.5012 16.314"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <rect
+                x="2.99634"
+                y="2.99609"
+                width="18.0075"
+                height="18.0075"
+                rx="3"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M15.0014 13.0002H6.99805"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <rect
+                x="6.99805"
+                y="6.99805"
+                width="3.50146"
+                height="3.00125"
+                rx="0.5"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+
+          <a href="#termin" class="btn btn-primary" aria-label="Termin">
+            <span class="hidden sm:block">Termin</span>
+            <svg
+              class="sm:hidden"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M7.99749 13.8391C7.95466 13.839 7.91358 13.8561 7.88348 13.8866C7.85339 13.9171 7.83679 13.9584 7.83743 14.0012C7.83776 14.0906 7.91013 14.1629 7.9995 14.1633C8.0574 14.1629 8.11071 14.1317 8.13935 14.0814C8.16799 14.031 8.16761 13.9693 8.13835 13.9193C8.10909 13.8693 8.0554 13.8388 7.99749 13.8391"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M8.99798 8.83717C8.95515 8.83706 8.91407 8.85417 8.88397 8.88464C8.85387 8.91512 8.83728 8.95641 8.83792 8.99923C8.83825 9.0886 8.91061 9.16097 8.99998 9.1613C9.08949 9.16075 9.1616 9.08774 9.16105 8.99823C9.1605 8.90873 9.08749 8.83661 8.99798 8.83717"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12.9994 15.8401C12.9566 15.84 12.9155 15.8571 12.8854 15.8876C12.8553 15.918 12.8387 15.9593 12.8394 16.0022C12.8397 16.0915 12.9121 16.1639 13.0014 16.1642C13.091 16.1637 13.1631 16.0907 13.1625 16.0012C13.162 15.9117 13.089 15.8395 12.9994 15.8401"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M11.9992 11.8381C11.9564 11.838 11.9153 11.8551 11.8852 11.8856C11.8551 11.9161 11.8385 11.9574 11.8391 12.0002C11.8395 12.0896 11.9118 12.1619 12.0012 12.1623C12.0591 12.1619 12.1124 12.1307 12.1411 12.0804C12.1697 12.0301 12.1693 11.9683 12.1401 11.9183C12.1108 11.8683 12.0571 11.8378 11.9992 11.8381"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M12.0001 2.99609C12.0001 7.96873 16.0312 11.9998 21.0038 11.9998C21.0038 16.9725 16.9727 21.0036 12.0001 21.0036C7.02745 21.0036 2.99634 16.9725 2.99634 11.9998C2.99634 7.02721 7.02745 2.99609 12.0001 2.99609Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </section>
+
+    <footer class="p-[clamp(1rem,0.6176rem+1.5686vw,2.5rem)] bg-Backg">
+      <div
+        class="bg-primary text-Invert-subheading p-[clamp(1.5rem,0.6078rem+3.6601vw,5rem)] rounded-4xl sm:rounded-[64px]"
+      >
+        <div class="flex flex-col gap-30 md:gap-40 container px-0">
+          <div class="md:grid md:grid-cols-3 xl:grid-cols-4 gap-x-40">
+            <div
+              class="md:col-span-4 xl:col-span-1 flex flex-col gap-40 not-md:border-b xl:border-r border-[#FF9232] not-md:pb-24 md:not-xl:mb-40 md:pr-40"
+            >
+              <a class="p-24 bg-white border_rounded md:not-xl:w-1/2">
+                <img src="./assets/icons/HeadLogo.svg" alt="" class="w-full" />
+              </a>
+              <div class="free_text gap-16!">
+                <p>
+                  Die Dienstleistungen von Insectra sind darauf ausgerichtet,
+                  qualitativ hochwertige, individuelle und einfühlsame Betreuung
+                  zu bieten.
+                </p>
+              </div>
+              <a href="" class="btn btn-secondary">Termin vereinbaren</a>
+            </div>
+            <div
+              class="py-24 not-md:border-b md:border-r border-[#FF9232] flex flex-col gap-40 font-medium"
+            >
+              <span class="text-28 text-Invert">Company</span>
+              <ul class="space-y-8">
+                <li><a href="">Page Link</a></li>
+                <li><a href="">Page Link</a></li>
+                <li><a href="">Page Link</a></li>
+                <li><a href="">Page Link</a></li>
+                <li><a href="">Page Link</a></li>
+              </ul>
+            </div>
+            <div
+              class="py-20 not-md:border-b md:border-r border-[#FF9232] flex flex-col gap-40 font-medium"
+            >
+              <span class="text-28 text-Invert">Services</span>
+              <ul class="space-y-8">
+                <li>
+                  <a
+                    href=""
+                    class="text-white/80 no-underline transition-colors duration-200 hover:text-white hover:no-underline"
+                    >Page Link</a
+                  >
+                </li>
+                <li><a href="">Page Link</a></li>
+                <li><a href="">Page Link</a></li>
+                <li><a href="">Page Link</a></li>
+                <li><a href="">Page Link</a></li>
+              </ul>
+            </div>
+            <div class="py-24 flex flex-col gap-40 free_text not-xl:col-span-2">
+              <div class="flex flex-col gap-40">
+                <span class="text-28 font-medium text-Invert">Address</span>
+                <div class="free_text gap-16!">
+                  <p>
+                    Lorem ipsum gravida massa nunc accumsan gravida gravida
+                    sapien in eu nec
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-40">
+                <span class="text-28 font-medium text-Invert"
+                  >Phone & Email</span
+                >
+                <div class="space-y-4">
+                  <a href="" class="flex gap-8">
+                    <span
+                      ><svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M10.8559 13.1444C9.6859 11.9744 8.8039 10.6644 8.2179 9.33536C8.0939 9.05436 8.1669 8.72536 8.3839 8.50836L9.2029 7.69036C9.8739 7.01936 9.8739 6.07036 9.2879 5.48436L8.1139 4.31036C7.3329 3.52936 6.0669 3.52936 5.2859 4.31036L4.6339 4.96236C3.8929 5.70336 3.5839 6.77236 3.7839 7.83236C4.2779 10.4454 5.7959 13.3064 8.2449 15.7554C10.6939 18.2044 13.5549 19.7224 16.1679 20.2164C17.2279 20.4164 18.2969 20.1074 19.0379 19.3664L19.6889 18.7154C20.4699 17.9344 20.4699 16.6684 19.6889 15.8874L18.5159 14.7144C17.9299 14.1284 16.9799 14.1284 16.3949 14.7144L15.4919 15.6184C15.2749 15.8354 14.9459 15.9084 14.6649 15.7844C13.3359 15.1974 12.0259 14.3144 10.8559 13.1444Z"
+                          stroke="white"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg> </span
+                    >+00 1234567890
+                  </a>
+                  <a href="" class="flex gap-8">
+                    <span
+                      ><svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M3 6.8V6.8C3 7.4 3.3 7.9 3.8 8.3L9.8 12.4C11.2 13.3 12.9 13.3 14.3 12.4L20.3 8.4C20.7 7.9 21 7.4 21 6.8V6.8C21 5.8 20.2 5 19.2 5H4.8C3.8 5 3 5.8 3 6.8Z"
+                          stroke="white"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M3 7V17C3 18.1 3.9 19 5 19H19C20.1 19 21 18.1 21 17V7"
+                          stroke="white"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M3.58789 18.4124L9.68189 12.3184"
+                          stroke="white"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M14.3601 12.3604L20.4121 18.4124"
+                          stroke="white"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg> </span
+                    >company@abc.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-16 sm:gap-40">
+            <div
+              class="xl:col-span-3 border_rounded not-md:h-180 border_rounded overflow-hidden xl:aspect-[1244.41/396.59]"
+            >
+              <img
+                src="./assets/images/Map3.webp"
+                alt=""
+                class="size-full object-cover object-center"
+              />
+            </div>
+            <div
+              class="border_rounded grid grid-cols-2 sm:grid-cols-4 md:grid-cols-2 gap-16 sm:gap-40"
+            >
+              <div
+                class="relative aspect-square border_rounded overflow-hidden bg-white flex items-center justify-center"
+              >
+                <img
+                  src="./assets/images/Certified1.png"
+                  alt=""
+                  class="w-fit h-fit object-contain"
+                />
+              </div>
+              <div
+                class="relative aspect-square border_rounded overflow-hidden bg-white flex items-center justify-center"
+              >
+                <img
+                  src="./assets/images/Certified2.png"
+                  alt=""
+                  class="w-fit h-fit object-contain"
+                />
+              </div>
+              <div
+                class="relative aspect-square border_rounded overflow-hidden bg-white flex items-center justify-center"
+              >
+                <img
+                  src="./assets/images/Certified3.png"
+                  alt=""
+                  class="w-fit h-fit object-contain"
+                />
+              </div>
+              <div
+                class="relative aspect-square border_rounded overflow-hidden bg-white flex items-center justify-center"
+              >
+                <img
+                  src="./assets/images/Certified4.png"
+                  alt=""
+                  class="w-fit h-fit object-contain"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="flex not-lg:flex-col-reverse flex-wrap gap-[clamp(1rem,0.6176rem+1.5686vw,2.5rem)] justify-between w-full border-t border-orange pt-24"
+          >
+            <p>© Copyright 2026 by Leeser und Will</p>
+            <ul
+              class="flex flex-wrap gap-y-8 gap-x-[clamp(1rem,0.6176rem+1.5686vw,2.5rem)]"
+            >
+              <a href="Impressum.html">Impressum</a>
+              <a href="">AGB</a>
+              <a href="">Datenschutz</a>
+              <a href="">Cookie-Richtlinie (EU)</a>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>

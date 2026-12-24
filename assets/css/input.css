@@ -38,7 +38,7 @@
   --breakpoint-md: 768px;
   --breakpoint-lg: 992px;
   --breakpoint-xl: 1200px;
-  --breakpoint-2xl: 1400px;
+  --breakpoint-2xl: 1400px; 
   --breakpoint-3xl: 1620px;
   --breakpoint-4xl: 1920px;
 
@@ -79,6 +79,7 @@
 
   /* Accent Orange */
   --color-orange: #ff6000;
+  
   --color-Backg: #f8fafc;
 
   --color-heading: #111111;
@@ -236,13 +237,13 @@
   .free_text ul ul {
     @apply list-[circle] mt-8;
   }
- .long .free_text :is(p, h2, h3, h4, h5, h6):has(+ ul) {
-  clear: both;
-}
+  .long .free_text :is(p, h2, h3, h4, h5, h6):has(+ ul) {
+    clear: both;
+  }
 
-.free_text ul {
-  clear: none;
-}
+  .free_text ul {
+    clear: none;
+  }
   .free_text ol ol {
     @apply mt-8;
   }
@@ -262,13 +263,13 @@
   .free_text ul img {
     @apply pt-5;
   }
- img {
-  @apply pointer-events-none select-none;
-}
-  
+  img {
+    @apply pointer-events-none select-none;
+  }
+
   .free_text strong {
-  color: #174c85;
-}
+    color: #174c85;
+  }
   .Karriere .free_text a[href^="mailto:"]::before {
     content: "";
     display: inline-block;
@@ -292,7 +293,7 @@
     background-position: center;
     background-size: contain;
     vertical-align: middle;
-  } 
+  }
   .heading_h1 {
     @apply text-h1;
   }
@@ -440,7 +441,17 @@
   }
 
   .ctm-list ul {
-    @apply space-y-16 text-lg;
+    @apply space-y-16 list-none p-0! text-lg;
+  }
+
+  .ctm-list ul li {
+    @apply relative pl-32;
+  }
+
+  .ctm-list ul li::before {
+    content: "";
+    background-image: url("https://happy42day.de/wp-content/themes/leeser-will/assets/icons/leeser-will-schaedlingsbekaempfung_logo-haus_01.svg");
+    @apply absolute left-0 top-0 h-21 w-24 mt-4 bg-contain bg-no-repeat;
   }
 
   .ctm-list li {
@@ -459,7 +470,7 @@
   .wm_wrapper {
     @apply absolute bottom-20 right-20 z-10;
   }
-  
+
   [x-cloak] {
     display: none !important;
   }
@@ -635,10 +646,11 @@
   @apply block w-full;
 }
 
-/* Inputs & textarea */
+/* Inputs, select & textarea */
 .contact-form input[type="text"],
 .contact-form input[type="tel"],
 .contact-form input[type="email"],
+.contact-form select,
 .contact-form textarea {
   @apply w-full px-14 py-12 rounded-xl border-[1.5px]
     border-bordercolor bg-white outline-none
@@ -647,6 +659,17 @@
 }
 .contact-form textarea {
   @apply resize-none min-h-130;
+}
+
+/* Select (Betreff) - custom chevron, same look as the inputs */
+.contact-form select {
+  @apply appearance-none cursor-pointer pr-48 text-heading
+    bg-no-repeat bg-position-[right_14px_center] bg-size-[24px_24px];
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M8 10L12 14L16 10' stroke='%23111' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+/* Hide the old IE/Edge arrow */
+.contact-form select::-ms-expand {
+  @apply hidden;
 }
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
@@ -731,10 +754,10 @@
 }
 /* Form Groups */
 .draft-form .form-grid {
-   @apply grid grid-cols-1 md:grid-cols-2 gap-x-28 gap-y-28;
+  @apply grid grid-cols-1 md:grid-cols-2 gap-x-28 gap-y-28;
 }
 .draft-form .form-grid > div {
-   @apply flex flex-col gap-8;
+  @apply flex flex-col gap-8;
 }
 
 /* Labels */
@@ -742,7 +765,7 @@
   @apply block text-heading;
 }
 .draft-form .form-group label span {
-  color: #BE2F33 !important;
+  color: #be2f33 !important;
 }
 
 /* Inputs & Textarea */
@@ -780,7 +803,7 @@
 
 /* Validation Messages */
 .draft-form > div > span {
-  @apply block mt-4 ;
+  @apply block mt-4;
 }
 
 /* Hide validation messages by default */
@@ -838,15 +861,270 @@
   @apply block w-full;
 }
 
-.wpcf7 form.invalid .wpcf7-response-output, .wpcf7 form.unaccepted .wpcf7-response-output, .wpcf7 form.payment-required .wpcf7-response-output {
-  border-color: #BE2F33 !important;
+/* ========================================
+   SER FORM SUBJECT (same as Draft Form + Betreff select)
+======================================== */
+.ser-from-subject {
+  @apply flex flex-col gap-24;
 }
 
+/* Form Groups */
+.ser-from-subject > div {
+  @apply flex flex-col gap-8;
+}
+.ser-from-subject .form-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-x-28 gap-y-28;
+}
+.ser-from-subject .form-grid > div {
+  @apply flex flex-col gap-8;
+}
 
+/* Labels */
+.ser-from-subject label {
+  @apply block text-heading;
+}
+.ser-from-subject .form-group label span {
+  color: #be2f33 !important;
+}
 
+/* Inputs, Select & Textarea */
+.ser-from-subject input[type="text"],
+.ser-from-subject input[type="tel"],
+.ser-from-subject input[type="email"],
+.ser-from-subject select,
+.ser-from-subject textarea {
+  @apply w-full px-14 py-12 rounded-xl border-[1.5px]
+    border-bordercolor bg-white outline-none
+    hover:border-primary
+    focus:border-primary focus:ring-0 transition;
+}
 
+/* Select (Betreff) - custom chevron */
+.ser-from-subject select {
+  @apply appearance-none cursor-pointer pr-48 text-heading
+    bg-no-repeat bg-position-[right_14px_center] bg-size-[24px_24px];
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M8 10L12 14L16 10' stroke='%23111' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.ser-from-subject select::-ms-expand {
+  @apply hidden;
+}
 
+/* ========================================
+   CUSTOM SELECT MENU (Betreff)
+   Customizable <select> - Chrome/Edge 135+.
+   Other browsers keep the native menu + chevron above.
+======================================== */
+@supports (appearance: base-select) {
+  .contact-form select,
+  .contact-form select::picker(select),
+  .ser-from-subject select,
+  .ser-from-subject select::picker(select) {
+    appearance: base-select;
+  }
 
+  /* Field: drop the background chevron, use ::picker-icon instead */
+  .contact-form select,
+  .ser-from-subject select {
+    display: flex;
+    align-items: center;    
+    background-image: none;
+    padding-right: 14px;
+  }
+  .contact-form select:open,
+  .ser-from-subject select:open {
+    border-color: var(--color-primary);
+  }
+
+  /* Chevron - rotates when the menu is open */
+  .contact-form select::picker-icon,
+  .ser-from-subject select::picker-icon {
+    content: "";
+    width: 24px;
+    height: 24px;
+    margin-left: auto;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M8 10L12 14L16 10' stroke='%23111' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+      no-repeat center / contain;
+    transition: rotate 0.3s ease;
+  }
+  .contact-form select:open::picker-icon,
+  .ser-from-subject select:open::picker-icon {
+    rotate: 180deg;
+  }
+
+  /* Dropdown panel */
+  .contact-form select::picker(select),
+  .ser-from-subject select::picker(select) {
+    margin-top: 8px;
+    padding: 6px;
+    border: none;
+    border-radius: 12px;
+    /* background-color: #174c85; */
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.18);
+    opacity: 0;
+    translate: 0 -8px;
+    transition:
+      opacity 0.2s ease,
+      translate 0.2s ease,
+      overlay 0.2s allow-discrete,
+      display 0.2s allow-discrete;
+  }
+  .contact-form select:open::picker(select),
+  .ser-from-subject select:open::picker(select) {
+    opacity: 1;
+    translate: 0 0;
+  }
+  @starting-style {
+    .contact-form select:open::picker(select),
+    .ser-from-subject select:open::picker(select) {
+      opacity: 0;
+      translate: 0 -8px;
+    }
+  }
+
+  /* Options */
+  .contact-form select option,
+  .ser-from-subject select option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: inset 0 0 0 transparent;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      padding-left 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+
+  /* Hover / keyboard focus: light blue tint, blue text,
+     orange accent bar on the left and a small slide-in */
+  .contact-form select option:hover,
+  .contact-form select option:focus-visible,
+  .ser-from-subject select option:hover,
+  .ser-from-subject select option:focus-visible {
+    background-color: color-mix(in srgb, var(--color-primary) 8%, #fff);
+    color: var(--color-primary);
+    padding-left: 18px;
+    /* box-shadow: inset 3px 0 0 var(--color-orange); */
+    outline: none;
+  }
+
+  /* Selected option */
+  .contact-form select option:checked,
+  .ser-from-subject select option:checked {
+    background-color: var(--color-primary);
+    color: #f8fafc;
+    font-weight: 600;
+  }
+  /* Selected + hover: keep it blue, just a bit lighter */
+  .contact-form select option:checked:hover,
+  .contact-form select option:checked:focus-visible,
+  .ser-from-subject select option:checked:hover,
+  .ser-from-subject select option:checked:focus-visible {
+    background-color: #174c85;
+    color: #f8fafc;
+  }
+
+  /* Checkmark: hidden, the blue background marks the selected option */
+  .contact-form select option::checkmark,
+  .ser-from-subject select option::checkmark {
+    display: none;
+  }
+}
+
+/* Textarea */
+.ser-from-subject textarea {
+  @apply resize-none min-h-130;
+}
+
+/* Placeholder */
+.ser-from-subject input::placeholder,
+.ser-from-subject textarea::placeholder {
+  @apply text-txt-body opacity-70;
+}
+
+/* Checkbox */
+.ser-from-subject input[type="checkbox"] {
+  @apply size-18 shrink-0 rounded border border-bordercolor
+    accent-primary cursor-pointer;
+}
+.ser-from-subject label:has(input[type="checkbox"]) {
+  @apply flex items-center gap-8 cursor-pointer;
+}
+
+/* Validation Messages */
+.ser-from-subject > div > span {
+  @apply block mt-4;
+}
+.ser-from-subject .hidden {
+  @apply hidden;
+}
+
+/* CF7 validation & response messages */
+.ser-from-subject .wpcf7-not-valid {
+  @apply border-[#BE2F33];
+}
+.ser-from-subject .wpcf7-not-valid-tip {
+  @apply block mt-4 text-[12px] text-[#BE2F33];
+}
+.ser-from-subject .error {
+  @apply block mt-4 text-[12px] text-[#BE2F33];
+}
+.ser-from-subject .wpcf7-response-output {
+  @apply m-0! px-14 py-12 border-[1.5px]
+    border-bordercolor text-txt-body;
+}
+
+/* Submit Button */
+.ser-from-subject input[type="submit"] {
+  @apply btn btn-primary mt-16 flex w-full cursor-pointer
+    items-center justify-center gap-8
+    disabled:cursor-not-allowed disabled:opacity-60
+    disabled:hover:bg-primary;
+  @apply bg-no-repeat bg-center bg-size-[24px_24px];
+}
+.ser-from-subject .wpcf7-spinner {
+  @apply hidden;
+}
+.wpcf7-form.submitting .ser-from-subject input[type="submit"] {
+  @apply cursor-wait text-transparent;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9' stroke-opacity='.3'/%3E%3Cpath d='M21 12a9 9 0 0 0-9-9'%3E%3CanimateTransform attributeName='transform' type='rotate' from='0 12 12' to='360 12 12' dur='.8s' repeatCount='indefinite'/%3E%3C/path%3E%3C/svg%3E");
+}
+
+/* Feature list */
+.ser-from-subject .form-features {
+  @apply flex flex-col sm:flex-row items-center
+    justify-center gap-16 sm:gap-28 pt-2 text-neutral-600;
+}
+.ser-from-subject .form-feature {
+  @apply flex items-center gap-8;
+}
+.ser-from-subject .form-feature svg {
+  @apply shrink-0;
+}
+
+/* Form Status */
+.ser-from-subject #form-status {
+  @apply mt-12 text-sm;
+}
+
+.ser-from-subject .cf7ic-style1 {
+  padding: 0 !important;
+}
+.ser-from-subject .form-checkbox .wpcf7-list-item {
+  @apply m-0;
+}
+.ser-from-subject .wpcf7-form-control-wrap {
+  @apply block w-full;
+}
+
+.wpcf7 form.invalid .wpcf7-response-output,
+.wpcf7 form.unaccepted .wpcf7-response-output,
+.wpcf7 form.payment-required .wpcf7-response-output {
+  border-color: #be2f33 !important;
+}
 
 /* ========================================
    404 PAGE - SEARCH
@@ -977,4 +1255,48 @@ body .glightbox-container .gslide-image img {
     height: min(calc(100vw - 32px), calc(100vh - 120px));
     margin: 60px auto;
   }
+}
+
+select {
+  appearance: base-select;
+  min-width: 300px;
+  border: 2px solid #000;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+::picker(select) {
+  appearance: base-select;
+  background: #fff;
+  border: 1px solid rgba(255, 225, 225, 0.8);
+  border-radius: 8px;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+selectdcoumnet {
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 18px;
+  margin: 4px 0;
+  border-radius: 14px;
+  background: transparent;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+option:checked {
+  background: var(--color-primary);
+  color: #fff;
+}
+option:hover {
+  background-color: color-mix(in srgb, var(--color-primary) 8%, #fff);
+  color: var(--color-primary);
 }
