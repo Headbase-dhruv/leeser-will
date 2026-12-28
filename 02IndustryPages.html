@@ -15,11 +15,15 @@
 
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
 
-    <script defer src="./assets/js/alpine.js"></script>
-    <script defer src="./assets/js/swiper-bundle.min.js"></script>
+    <script defer src="assets/js/alpine.js"></script>
+    <script defer src="assets/js/swiper-bundle.min.js"></script>
 
-    <link rel="stylesheet" href="./assets/css/style.css" />
-    <link rel="stylesheet" href="./assets/css/swiper.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/swiper.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css"
+    />
     <title>Document 1</title>
   </head>
   <body>
@@ -289,12 +293,12 @@
         </div>
       </section>
 
-      <!-- ses-2 -->
+      <!-- sec-2 -->
       <section class="py-sec ctm_sec overflow-visible">
         <div class="container">
           <div class="component">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-80 relative z-10">
-              <div class="flex items-center justify-center gap-16">
+              <div class="flex items-center justify-center gap-16 relative ">
                 <div
                   class="w-fit flex items-center justify-center gap-16 relative"
                 >
@@ -415,8 +419,9 @@
             </div>
           </div>
         </div>
+        <!-- left said -->
         <div
-          class="absolute not-sm:top-[30%] not-lg:sm:top-3/7 left-1/4 md:left-1/3 lg:-bottom-80 lg:left-20 h-[clamp(10rem,8.775rem+6.125vw,16.125rem)]"
+          class=" not-sm:top-[30%] not-lg:sm:top-3/7 left-0! md:left-1/3 lg:-bottom-80 lg:left-20 h-[clamp(10rem,8.775rem+6.125vw,16.125rem)]"
         >
           <img
             src="./assets/icons/IndustryPages1.svg"
@@ -424,6 +429,7 @@
             class="size-full"
           />
         </div>
+        <!-- Right said -->
         <div
           class="absolute right-50 -bottom-100 h-[clamp(7.5rem,6.5625rem+4.6875vw,12.1875rem)] hidden md:block"
         >
@@ -839,7 +845,7 @@
       <!-- Hotel -->
       <section x-data="{ active: 'Gästezimmer' }" class="py-sec ctm_sec z-10">
         <div class="container xl:pr-0 relative">
-          <div class="flex flex-col gap-40 py-80">
+          <div class="flex flex-col gap-40 mb-80 md:mb-120 lg:mb-140 xl:m y-80">
             <span class="badge">Interaktiver Immobilienratgeber</span>
             <div class="flex flex-col gap-16 xl:max-w-520 4xl:max-w-800">
               <h2>Schützen Sie jeden Bereich Ihres Hotels.</h2>
@@ -1144,34 +1150,34 @@
       <section>
         <div
           class="min-h-600 py-sec bg-cover bg-center relative flex flex-col items-center justify-center gap-40 md:gap-80 text-Invert-subheading"
-          style="
-            background-image: url(&quot;./assets/images/IndustryPagesCTA.webp&quot;);
-          "
+         style="
+            background-image: url(&quot;././assets/images/IndustryPagesCTA.webp&quot;);"
         >
-          <div class="container col">
-            <div class="free_text text-center relative z-20">
-              <h2 class="text-white!">
-                Machen Sie Ihr Schädlingsproblem zu unserem.
-              </h2>
-              <p class="max-w-xl mx-auto">
-                Ganz gleich, ob Sie mit einem akuten Schädlingsbefall zu kämpfen
-                haben oder einen zuverlässigen Partner für die langfristige
-                Schädlingsbekämpfung suchen: Unsere IHK-geprüften
-                Schädlingsbekämpfer stehen Ihnen zur Seite. <br />
-                Kontaktieren Sie uns noch heute und erhalten Sie eine
-                professionelle, auf Ihre Bedürfnisse zugeschnittene Beratung.
-              </p>
-            </div>
-            <div
-              class="flex flex-col lg:flex-row gap-24 lg:gap-40 relative z-20 items-center justify-center"
+        <img src="https://happy42day.de/wp-content/uploads/2026/10/KI-generiert.svg" alt="" class="wm_wrapper">
+          <div
+            class="col text-center justify-center items-center [&_ul>li]:text-left! relative z-20 container"
+          >
+            <h2 class="text-white!">
+              Lassen Sie nicht zu, dass Schädlinge Ihr Grundstück übernehmen.
+            </h2>
+            <p class="max-w-xl mx-auto">
+              Ganz gleich, ob Sie mit einem akuten Schädlingsbefall zu kämpfen
+              haben oder einen zuverlässigen Partner für die langfristige
+              Schädlingsbekämpfung suchen – unsere zertifizierten Experten
+              stehen Ihnen zur Seite. Kontaktieren Sie Leeser & Will noch heute
+              und erhalten Sie eine professionelle, auf Ihre Bedürfnisse
+              zugeschnittene Beratung.
+            </p>
+          </div>
+          <div
+            class="flex flex-col lg:flex-row gap-24 lg:gap-40 relative z-20 items-center"
+          >
+            <a href="" class="btn btn-secondary not-lg:w-full"
+              >Sprechen Sie mit einem Experten</a
             >
-              <a href="" class="btn btn-secondary"
-                >Sprechen Sie mit einem Experten</a
-              >
-              <a href="" class="btn btn-primary"
-                >Vereinbaren Sie einen Inspektionstermin</a
-              >
-            </div>
+            <a href="" class="btn btn-primary not-sm:w-full"
+              >Vereinbaren Sie einen Inspektionstermin</a
+            >
           </div>
           <div class="overlay-dark"></div>
         </div>
@@ -1180,7 +1186,7 @@
       <!-- Testi -->
       <section class="py-sec ctm_sec">
         <div class="container">
-          <div class="row cols_1">
+          <div class="col">
             <div class="free_text text-center">
               <h2>Über 10.000 zufriedene Kunden.</h2>
               <p>
@@ -1188,337 +1194,356 @@
                 Google.auf einen Blick
               </p>
             </div>
-            <!-- swiper -->
-            <div class="grid xl:grid-cols-3 gap-40">
-              <div
-                class="shadow-2xl shadow-o border_rounded p-24 flex flex-col gap-40"
-              >
-                <div
-                  class="flex flex-col-reverse sm:flex-row gap-16 sm:gap-24 justify-between"
-                >
-                  <div class="free_text gap-0!">
-                    <h3>Hasan Y.</h3>
-                    <span>05.09.2024</span>
-                  </div>
-                  <div class="flex items-center gap-10 shrink-0">
-                    <div class="flex gap-4 text-[#EFB100]">
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                    </div>
-                    <span>5/5</span>
-                  </div>
-                </div>
-                <svg
-                  width="27"
-                  height="24"
-                  viewBox="0 0 27 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    opacity="0.2"
-                    fill-rule="evenodd"
-                    clip-rule="evenodd"
-                    d="M12.2727 8.44264C12.2727 11.8376 11.39 14.8416 9.6244 17.4548C7.85885 20.068 5.49043 22.2457 2.51914 23.9878C2.38995 24.0325 2.18541 23.9543 1.9055 23.7533C1.6256 23.5523 1.39952 23.3401 1.22727 23.1168C1.05502 22.8934 0.904306 22.6142 0.77512 22.2792C0.645933 21.9442 0.645933 21.732 0.77512 21.6426C2.23923 20.6152 3.4988 19.5655 4.55383 18.4934C5.60885 17.4213 6.13636 15.7685 6.13636 13.535C6.13636 12.999 6.10407 12.6193 6.03947 12.3959C5.97488 12.1726 5.85646 12.0609 5.68421 12.0609C5.55502 12.0609 5.41507 12.0944 5.26435 12.1614C5.11364 12.2284 4.93062 12.2619 4.71531 12.2619C3.46651 12.2619 2.36842 11.8041 1.42105 10.8883C0.473684 9.97259 0 8.53198 0 6.5665C0 4.91371 0.549043 3.40609 1.64713 2.04365C2.74522 0.681218 4.1555 0 5.87799 0C7.81579 0 9.36603 0.804061 10.5287 2.41218C11.6914 4.0203 12.2727 6.03046 12.2727 8.44264ZM27 8.44264C27 11.8376 26.1172 14.8416 24.3517 17.4548C22.5861 20.068 20.2177 22.2457 17.2464 23.9878C17.1172 24.0325 16.9127 23.9543 16.6328 23.7533C16.3529 23.5523 16.1268 23.3401 15.9545 23.1168C15.7823 22.8934 15.6316 22.6142 15.5024 22.2792C15.3732 21.9442 15.3732 21.732 15.5024 21.6426C16.9665 20.6152 18.2261 19.5655 19.2811 18.4934C20.3361 17.4213 20.8636 15.7685 20.8636 13.535C20.8636 12.999 20.8313 12.6193 20.7667 12.3959C20.7022 12.1726 20.5837 12.0609 20.4115 12.0609C20.2823 12.0609 20.1423 12.0944 19.9916 12.1614C19.8409 12.2284 19.6579 12.2619 19.4426 12.2619C18.1938 12.2619 17.0957 11.8041 16.1483 10.8883C15.201 9.97259 14.7273 8.53198 14.7273 6.5665C14.7273 4.91371 15.2763 3.40609 16.3744 2.04365C17.4725 0.681218 18.8828 0 20.6053 0C22.5431 0 24.0933 0.804061 25.256 2.41218C26.4187 4.0203 27 6.03046 27 8.44264Z"
-                    fill="#FF6000"
-                  />
-                </svg>
+            <div class="">
+              <div class="swiper reviewSwiper px-10! -mx-10!">
+                <div class="swiper-wrapper h-auto!">
+                  <!-- Review 1 -->
+                  <div class="swiper-slide h-auto!">
+                    <div
+                      class="shadow-md border_rounded p-24 flex flex-col gap-24 md:gap-40"
+                    >
+                      <div class="flex gap-24 justify-between items-start">
+                        <div class="free_text gap-0!">
+                          <h3>Hasan Y.</h3>
+                          <span>05.09.2024</span>
+                        </div>
+                        <div class="flex items-center gap-10 shrink-0">
+                          <div class="flex gap-4 text-[#EFB100]">
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                          </div>
+                          <span>5/5</span>
+                        </div>
+                      </div>
 
-                <p>
-                  Lorem ipsum vitae vitae maecenas lacus in tristique pretium
-                  amet sit ut sapien ultrices elementum aliquet sem enim
-                  tincidunt semper senectus vulputate ut faucibus nunc feugiat a
-                  tellus rhoncus sit maecenas massa cras arcu massa tortor sed
-                  nullam at nunc
-                </p>
-              </div>
-              <div
-                class="shadow-2xl shadow-o border_rounded p-24 flex flex-col gap-40"
-              >
-                <div
-                  class="flex flex-col-reverse sm:flex-row gap-16 sm:gap-24 justify-between"
-                >
-                  <div class="free_text gap-0!">
-                    <h3>Hasan Y.</h3>
-                    <span>05.09.2024</span>
-                  </div>
-                  <div class="flex items-center gap-10 shrink-0">
-                    <div class="flex gap-4 text-[#EFB100]">
                       <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
+                        width="27"
+                        height="24"
+                        viewBox="0 0 27 24"
                         fill="none"
                         xmlns="http://www.w3.org/2000/svg"
                       >
                         <path
+                          opacity="0.2"
                           fill-rule="evenodd"
                           clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
+                          d="M12.2727 8.44264C12.2727 11.8376 11.39 14.8416 9.6244 17.4548C7.85885 20.068 5.49043 22.2457 2.51914 23.9878C2.38995 24.0325 2.18541 23.9543 1.9055 23.7533C1.6256 23.5523 1.39952 23.3401 1.22727 23.1168C1.05502 22.8934 0.904306 22.6142 0.77512 22.2792C0.645933 21.9442 0.645933 21.732 0.77512 21.6426C2.23923 20.6152 3.4988 19.5655 4.55383 18.4934C5.60885 17.4213 6.13636 15.7685 6.13636 13.535C6.13636 12.999 6.10407 12.6193 6.03947 12.3959C5.97488 12.1726 5.85646 12.0609 5.68421 12.0609C5.55502 12.0609 5.41507 12.0944 5.26435 12.1614C5.11364 12.2284 4.93062 12.2619 4.71531 12.2619C3.46651 12.2619 2.36842 11.8041 1.42105 10.8883C0.473684 9.97259 0 8.53198 0 6.5665C0 4.91371 0.549043 3.40609 1.64713 2.04365C2.74522 0.681218 4.1555 0 5.87799 0C7.81579 0 9.36603 0.804061 10.5287 2.41218C11.6914 4.0203 12.2727 6.03046 12.2727 8.44264ZM27 8.44264C27 11.8376 26.1172 14.8416 24.3517 17.4548C22.5861 20.068 20.2177 22.2457 17.2464 23.9878C17.1172 24.0325 16.9127 23.9543 16.6328 23.7533C16.3529 23.5523 16.1268 23.3401 15.9545 23.1168C15.7823 22.8934 15.6316 22.6142 15.5024 22.2792C15.3732 21.9442 15.3732 21.732 15.5024 21.6426C16.9665 20.6152 18.2261 19.5655 19.2811 18.4934C20.3361 17.4213 20.8636 15.7685 20.8636 13.535C20.8636 12.999 20.8313 12.6193 20.7667 12.3959C20.7022 12.1726 20.5837 12.0609 20.4115 12.0609C20.2823 12.0609 20.1423 12.0944 19.9916 12.1614C19.8409 12.2284 19.6579 12.2619 19.4426 12.2619C18.1938 12.2619 17.0957 11.8041 16.1483 10.8883C15.201 9.97259 14.7273 8.53198 14.7273 6.5665C14.7273 4.91371 15.2763 3.40609 16.3744 2.04365C17.4725 0.681218 18.8828 0 20.6053 0C22.5431 0 24.0933 0.804061 25.256 2.41218C26.4187 4.0203 27 6.03046 27 8.44264Z"
+                          fill="#FF6000"
                         />
                       </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                    </div>
-                    <span>5/5</span>
-                  </div>
-                </div>
-                <svg
-                  width="27"
-                  height="24"
-                  viewBox="0 0 27 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    opacity="0.2"
-                    fill-rule="evenodd"
-                    clip-rule="evenodd"
-                    d="M12.2727 8.44264C12.2727 11.8376 11.39 14.8416 9.6244 17.4548C7.85885 20.068 5.49043 22.2457 2.51914 23.9878C2.38995 24.0325 2.18541 23.9543 1.9055 23.7533C1.6256 23.5523 1.39952 23.3401 1.22727 23.1168C1.05502 22.8934 0.904306 22.6142 0.77512 22.2792C0.645933 21.9442 0.645933 21.732 0.77512 21.6426C2.23923 20.6152 3.4988 19.5655 4.55383 18.4934C5.60885 17.4213 6.13636 15.7685 6.13636 13.535C6.13636 12.999 6.10407 12.6193 6.03947 12.3959C5.97488 12.1726 5.85646 12.0609 5.68421 12.0609C5.55502 12.0609 5.41507 12.0944 5.26435 12.1614C5.11364 12.2284 4.93062 12.2619 4.71531 12.2619C3.46651 12.2619 2.36842 11.8041 1.42105 10.8883C0.473684 9.97259 0 8.53198 0 6.5665C0 4.91371 0.549043 3.40609 1.64713 2.04365C2.74522 0.681218 4.1555 0 5.87799 0C7.81579 0 9.36603 0.804061 10.5287 2.41218C11.6914 4.0203 12.2727 6.03046 12.2727 8.44264ZM27 8.44264C27 11.8376 26.1172 14.8416 24.3517 17.4548C22.5861 20.068 20.2177 22.2457 17.2464 23.9878C17.1172 24.0325 16.9127 23.9543 16.6328 23.7533C16.3529 23.5523 16.1268 23.3401 15.9545 23.1168C15.7823 22.8934 15.6316 22.6142 15.5024 22.2792C15.3732 21.9442 15.3732 21.732 15.5024 21.6426C16.9665 20.6152 18.2261 19.5655 19.2811 18.4934C20.3361 17.4213 20.8636 15.7685 20.8636 13.535C20.8636 12.999 20.8313 12.6193 20.7667 12.3959C20.7022 12.1726 20.5837 12.0609 20.4115 12.0609C20.2823 12.0609 20.1423 12.0944 19.9916 12.1614C19.8409 12.2284 19.6579 12.2619 19.4426 12.2619C18.1938 12.2619 17.0957 11.8041 16.1483 10.8883C15.201 9.97259 14.7273 8.53198 14.7273 6.5665C14.7273 4.91371 15.2763 3.40609 16.3744 2.04365C17.4725 0.681218 18.8828 0 20.6053 0C22.5431 0 24.0933 0.804061 25.256 2.41218C26.4187 4.0203 27 6.03046 27 8.44264Z"
-                    fill="#FF6000"
-                  />
-                </svg>
 
-                <p>
-                  Lorem ipsum vitae vitae maecenas lacus in tristique pretium
-                  amet sit ut sapien ultrices elementum aliquet sem enim
-                  tincidunt semper senectus vulputate ut faucibus nunc feugiat a
-                  tellus rhoncus sit maecenas massa cras arcu massa tortor sed
-                  nullam at nunc
-                </p>
-              </div>
-              <div
-                class="shadow-2xl shadow-o border_rounded p-24 flex flex-col gap-40"
-              >
-                <div
-                  class="flex flex-col-reverse sm:flex-row gap-16 sm:gap-24 justify-between"
-                >
-                  <div class="free_text gap-0!">
-                    <h3>Hasan Y.</h3>
-                    <span>05.09.2024</span>
-                  </div>
-                  <div class="flex items-center gap-10 shrink-0">
-                    <div class="flex gap-4 text-[#EFB100]">
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
-                      <svg
-                        width="17"
-                        height="16"
-                        viewBox="0 0 17 16"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          clip-rule="evenodd"
-                          d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
-                          fill="#EFB100"
-                        />
-                      </svg>
+                      <p class="line-clamp-5 md:not-xl:line-clamp-6">
+                        Lorem ipsum vitae vitae maecenas lacus in tristique
+                        pretium amet sit ut sapien ultrices elementum aliquet
+                        sem enim tincidunt semper senectus vulputate ut faucibus
+                        nunc feugiat a tellus rhoncus sit maecenas massa cras
+                        arcu massa tortor sed nullam at nunc Lorem ipsum vitae
+                        vitae maecenas lacus in tristique pretium amet sit ut
+                        sapien ultrices elementum aliquet sem enim tincidunt
+                        semper senectus vulputate ut faucibus nunc feugiat a
+                        tellus rhoncus sit maecenas massa cras arcu massa tortor
+                        sed nullam at nunc
+                      </p>
                     </div>
-                    <span>5/5</span>
                   </div>
-                </div>
-                <svg
-                  width="27"
-                  height="24"
-                  viewBox="0 0 27 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    opacity="0.2"
-                    fill-rule="evenodd"
-                    clip-rule="evenodd"
-                    d="M12.2727 8.44264C12.2727 11.8376 11.39 14.8416 9.6244 17.4548C7.85885 20.068 5.49043 22.2457 2.51914 23.9878C2.38995 24.0325 2.18541 23.9543 1.9055 23.7533C1.6256 23.5523 1.39952 23.3401 1.22727 23.1168C1.05502 22.8934 0.904306 22.6142 0.77512 22.2792C0.645933 21.9442 0.645933 21.732 0.77512 21.6426C2.23923 20.6152 3.4988 19.5655 4.55383 18.4934C5.60885 17.4213 6.13636 15.7685 6.13636 13.535C6.13636 12.999 6.10407 12.6193 6.03947 12.3959C5.97488 12.1726 5.85646 12.0609 5.68421 12.0609C5.55502 12.0609 5.41507 12.0944 5.26435 12.1614C5.11364 12.2284 4.93062 12.2619 4.71531 12.2619C3.46651 12.2619 2.36842 11.8041 1.42105 10.8883C0.473684 9.97259 0 8.53198 0 6.5665C0 4.91371 0.549043 3.40609 1.64713 2.04365C2.74522 0.681218 4.1555 0 5.87799 0C7.81579 0 9.36603 0.804061 10.5287 2.41218C11.6914 4.0203 12.2727 6.03046 12.2727 8.44264ZM27 8.44264C27 11.8376 26.1172 14.8416 24.3517 17.4548C22.5861 20.068 20.2177 22.2457 17.2464 23.9878C17.1172 24.0325 16.9127 23.9543 16.6328 23.7533C16.3529 23.5523 16.1268 23.3401 15.9545 23.1168C15.7823 22.8934 15.6316 22.6142 15.5024 22.2792C15.3732 21.9442 15.3732 21.732 15.5024 21.6426C16.9665 20.6152 18.2261 19.5655 19.2811 18.4934C20.3361 17.4213 20.8636 15.7685 20.8636 13.535C20.8636 12.999 20.8313 12.6193 20.7667 12.3959C20.7022 12.1726 20.5837 12.0609 20.4115 12.0609C20.2823 12.0609 20.1423 12.0944 19.9916 12.1614C19.8409 12.2284 19.6579 12.2619 19.4426 12.2619C18.1938 12.2619 17.0957 11.8041 16.1483 10.8883C15.201 9.97259 14.7273 8.53198 14.7273 6.5665C14.7273 4.91371 15.2763 3.40609 16.3744 2.04365C17.4725 0.681218 18.8828 0 20.6053 0C22.5431 0 24.0933 0.804061 25.256 2.41218C26.4187 4.0203 27 6.03046 27 8.44264Z"
-                    fill="#FF6000"
-                  />
-                </svg>
 
-                <p>
-                  Lorem ipsum vitae vitae maecenas lacus in tristique pretium
-                  amet sit ut sapien ultrices elementum aliquet sem enim
-                  tincidunt semper senectus vulputate ut faucibus nunc feugiat a
-                  tellus rhoncus sit maecenas massa cras arcu massa tortor sed
-                  nullam at nunc
-                </p>
+                  <!-- Review 2 -->
+                  <div class="swiper-slide h-auto!">
+                    <div
+                      class="shadow-lg h-full shadow-o border_rounded p-24 flex flex-col gap-24 md:gap-40"
+                    >
+                      <div class="flex gap-24 justify-between items-start">
+                        <div class="free_text gap-0!">
+                          <h3>Hasan Y.</h3>
+                          <span>05.09.2024</span>
+                        </div>
+                        <div class="flex items-center gap-10 shrink-0">
+                          <div class="flex gap-4 text-[#EFB100]">
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                          </div>
+                          <span>5/5</span>
+                        </div>
+                      </div>
+
+                      <svg
+                        width="27"
+                        height="24"
+                        viewBox="0 0 27 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          opacity="0.2"
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M12.2727 8.44264C12.2727 11.8376 11.39 14.8416 9.6244 17.4548C7.85885 20.068 5.49043 22.2457 2.51914 23.9878C2.38995 24.0325 2.18541 23.9543 1.9055 23.7533C1.6256 23.5523 1.39952 23.3401 1.22727 23.1168C1.05502 22.8934 0.904306 22.6142 0.77512 22.2792C0.645933 21.9442 0.645933 21.732 0.77512 21.6426C2.23923 20.6152 3.4988 19.5655 4.55383 18.4934C5.60885 17.4213 6.13636 15.7685 6.13636 13.535C6.13636 12.999 6.10407 12.6193 6.03947 12.3959C5.97488 12.1726 5.85646 12.0609 5.68421 12.0609C5.55502 12.0609 5.41507 12.0944 5.26435 12.1614C5.11364 12.2284 4.93062 12.2619 4.71531 12.2619C3.46651 12.2619 2.36842 11.8041 1.42105 10.8883C0.473684 9.97259 0 8.53198 0 6.5665C0 4.91371 0.549043 3.40609 1.64713 2.04365C2.74522 0.681218 4.1555 0 5.87799 0C7.81579 0 9.36603 0.804061 10.5287 2.41218C11.6914 4.0203 12.2727 6.03046 12.2727 8.44264ZM27 8.44264C27 11.8376 26.1172 14.8416 24.3517 17.4548C22.5861 20.068 20.2177 22.2457 17.2464 23.9878C17.1172 24.0325 16.9127 23.9543 16.6328 23.7533C16.3529 23.5523 16.1268 23.3401 15.9545 23.1168C15.7823 22.8934 15.6316 22.6142 15.5024 22.2792C15.3732 21.9442 15.3732 21.732 15.5024 21.6426C16.9665 20.6152 18.2261 19.5655 19.2811 18.4934C20.3361 17.4213 20.8636 15.7685 20.8636 13.535C20.8636 12.999 20.8313 12.6193 20.7667 12.3959C20.7022 12.1726 20.5837 12.0609 20.4115 12.0609C20.2823 12.0609 20.1423 12.0944 19.9916 12.1614C19.8409 12.2284 19.6579 12.2619 19.4426 12.2619C18.1938 12.2619 17.0957 11.8041 16.1483 10.8883C15.201 9.97259 14.7273 8.53198 14.7273 6.5665C14.7273 4.91371 15.2763 3.40609 16.3744 2.04365C17.4725 0.681218 18.8828 0 20.6053 0C22.5431 0 24.0933 0.804061 25.256 2.41218C26.4187 4.0203 27 6.03046 27 8.44264Z"
+                          fill="#FF6000"
+                        />
+                      </svg>
+
+                      <p class="line-clamp-5 md:not-xl:line-clamp-6">
+                        Lorem ipsum vitae vitae maecenas lacus in tristique
+                        pretium amet sit ut sapien ultrices elementum aliquet
+                        sem enim
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Review 3 -->
+                  <div class="swiper-slide h-auto!">
+                    <div
+                      class="shadow-lg shadow-o border_rounded p-24 flex flex-col gap-24 md:gap-40"
+                    >
+                      <div class="flex gap-24 justify-between items-start">
+                        <div class="free_text gap-0!">
+                          <h3>Hasan Y.</h3>
+                          <span>05.09.2024</span>
+                        </div>
+                        <div class="flex items-center gap-10 shrink-0">
+                          <div class="flex gap-4 text-[#EFB100]">
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8.35568 13.7673L12.3667 15.8752C13.1477 16.2852 14.0597 15.6223 13.9107 14.7533L13.1447 10.2873L16.3907 7.12625C17.0227 6.51025 16.6747 5.43725 15.8007 5.31025L11.3167 4.65825L9.31168 0.59325C8.92168 -0.19775 7.79268 -0.19775 7.40268 0.59325L5.39668 4.65825L0.912678 5.31025C0.0396779 5.43725 -0.309322 6.51025 0.322678 7.12625L3.56868 10.2873L2.80268 14.7533C2.65368 15.6223 3.56568 16.2862 4.34668 15.8752L8.35768 13.7673H8.35568Z"
+                                fill="#EFB100"
+                              />
+                            </svg>
+                          </div>
+                          <span>5/5</span>
+                        </div>
+                      </div>
+
+                      <svg
+                        width="27"
+                        height="24"
+                        viewBox="0 0 27 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          opacity="0.2"
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M12.2727 8.44264C12.2727 11.8376 11.39 14.8416 9.6244 17.4548C7.85885 20.068 5.49043 22.2457 2.51914 23.9878C2.38995 24.0325 2.18541 23.9543 1.9055 23.7533C1.6256 23.5523 1.39952 23.3401 1.22727 23.1168C1.05502 22.8934 0.904306 22.6142 0.77512 22.2792C0.645933 21.9442 0.645933 21.732 0.77512 21.6426C2.23923 20.6152 3.4988 19.5655 4.55383 18.4934C5.60885 17.4213 6.13636 15.7685 6.13636 13.535C6.13636 12.999 6.10407 12.6193 6.03947 12.3959C5.97488 12.1726 5.85646 12.0609 5.68421 12.0609C5.55502 12.0609 5.41507 12.0944 5.26435 12.1614C5.11364 12.2284 4.93062 12.2619 4.71531 12.2619C3.46651 12.2619 2.36842 11.8041 1.42105 10.8883C0.473684 9.97259 0 8.53198 0 6.5665C0 4.91371 0.549043 3.40609 1.64713 2.04365C2.74522 0.681218 4.1555 0 5.87799 0C7.81579 0 9.36603 0.804061 10.5287 2.41218C11.6914 4.0203 12.2727 6.03046 12.2727 8.44264ZM27 8.44264C27 11.8376 26.1172 14.8416 24.3517 17.4548C22.5861 20.068 20.2177 22.2457 17.2464 23.9878C17.1172 24.0325 16.9127 23.9543 16.6328 23.7533C16.3529 23.5523 16.1268 23.3401 15.9545 23.1168C15.7823 22.8934 15.6316 22.6142 15.5024 22.2792C15.3732 21.9442 15.3732 21.732 15.5024 21.6426C16.9665 20.6152 18.2261 19.5655 19.2811 18.4934C20.3361 17.4213 20.8636 15.7685 20.8636 13.535C20.8636 12.999 20.8313 12.6193 20.7667 12.3959C20.7022 12.1726 20.5837 12.0609 20.4115 12.0609C20.2823 12.0609 20.1423 12.0944 19.9916 12.1614C19.8409 12.2284 19.6579 12.2619 19.4426 12.2619C18.1938 12.2619 17.0957 11.8041 16.1483 10.8883C15.201 9.97259 14.7273 8.53198 14.7273 6.5665C14.7273 4.91371 15.2763 3.40609 16.3744 2.04365C17.4725 0.681218 18.8828 0 20.6053 0C22.5431 0 24.0933 0.804061 25.256 2.41218C26.4187 4.0203 27 6.03046 27 8.44264Z"
+                          fill="#FF6000"
+                        />
+                      </svg>
+
+                      <p class="line-clamp-5 md:not-xl:line-clamp-6">
+                        Lorem ipsum vitae vitae maecenas lacus in tristique
+                        pretium amet sit ut sapien ultrices elementum aliquet
+                        sem enim tincidunt semper senectus vulputate ut faucibus
+                        nunc feugiat a tellus rhoncus sit maecenas massa cras
+                        arcu massa tortor sed nullam at nunc
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Review 4 -->
+                </div>
+
+                <!-- Pagination -->
+                <div class="review-pagination mt-40 flex justify-center"></div>
               </div>
             </div>
           </div>
@@ -1538,7 +1563,7 @@
       <section class="py-sec ctm_sec bg-Backg">
         <div class="container">
           <div class="component">
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-80">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-40 lg:gap-80">
               <div class="lg:col-span-2 col">
                 <h2>Warum Leeser & Will? Wir haben 2 Ziele!</h2>
                 <div class="free_text">
@@ -1604,13 +1629,13 @@
                   oder in Ihrem Betrieb erwartet.
                 </p>
               </div>
-              <div
-                class="h-fit xl:h-[clamp(17.5rem,12.0196rem+22.4837vw,39rem)] border_rounded overflow-hidden relative"
+             <div
+                class="h-fit not-xl:h-[clamp(17.5rem,12.0196rem+22.4837vw,39rem)] border_rounded overflow-hidden relative"
               >
                 <img
                   src="././assets/images/IndustryPagesQ&A.webp"
                   alt=""
-                  class="size-full object-cover object-center"
+                  class="h-full w-full object-cover object-center"
                 />
                 <img
                   src="https://happy42day.de/wp-content/uploads/2026/10/KI-generiert.svg"
@@ -1661,13 +1686,7 @@
                         möglich an, damit unser Team Ihnen helfen kann, den
                         schnellstmöglichen Termin zu finden.
                       </p>
-                      <p>
-                        Je nach Standort und Zeitplan ist möglicherweise ein
-                        Service am selben Tag verfügbar. Wenn Sie ein dringendes
-                        Schädlingsproblem haben, rufen Sie bitte so früh wie
-                        möglich an, damit unser Team Ihnen helfen kann, den
-                        schnellstmöglichen Termin zu finden.
-                      </p>
+                      
                     </div>
                   </div>
                 </li>

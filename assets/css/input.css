@@ -483,7 +483,7 @@
   transition: all 0.3s ease;
 }
 @utility btn {
-  @apply py-12 px-20 xsm:px-24 rounded-full font-medium flex gap-8 items-center w-fit text-16 text-center justify-center;
+  @apply py-12 px-20 xsm:px-24 rounded-full font-medium flex gap-8 items-center w-full sm:w-fit text-16 text-center justify-center;
 }
 @utility btn-primary {
   @apply bg-primary text-white hover:bg-orange transition-slow;
