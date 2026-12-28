@@ -1435,6 +1435,9 @@
   .h-fit {
     height: fit-content;
   }
+  .h-fit\! {
+    height: fit-content !important;
+  }
   .h-full {
     height: 100%;
   }
@@ -4089,11 +4092,23 @@
     .xl\:w-400 {
       width: calc(var(--spacing) * 400);
     }
+    .xl\:w-\[\%\] {
+      width: %;
+    }
     .xl\:w-\[25\%\] {
       width: 25%;
     }
+    .xl\:w-\[35\%\] {
+      width: 35%;
+    }
     .xl\:w-\[37\.5\%\] {
       width: 37.5%;
+    }
+    .xl\:w-\[38\%\] {
+      width: 38%;
+    }
+    .xl\:w-\[39\%\] {
+      width: 39%;
     }
     .xl\:w-\[40\%\] {
       width: 40%;
@@ -4103,6 +4118,9 @@
     }
     .xl\:w-\[clamp\(37\.5rem\,-38\.0208rem\+100\.6944vw\,82\.8125rem\)\] {
       width: clamp(37.5rem, -38.0208rem + 100.6944vw, 82.8125rem);
+    }
+    .xl\:w-auto {
+      width: auto;
     }
     .xl\:max-w-520 {
       max-width: calc(var(--spacing) * 520);
