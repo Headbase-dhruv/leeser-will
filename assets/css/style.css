@@ -1693,6 +1693,9 @@
   .h-\[clamp\(16\.875rem\,13\.2108rem\+15\.0327vw\,31\.25rem\)\] {
     height: clamp(16.875rem, 13.2108rem + 15.0327vw, 31.25rem);
   }
+  .h-\[clamp\(18\.75rem\,10\.8125rem\+39\.6875vw\,58\.4375rem\)\] {
+    height: clamp(18.75rem, 10.8125rem + 39.6875vw, 58.4375rem);
+  }
   .h-\[clamp\(18\.75rem\,14\.6716rem\+16\.732vw\,34\.75rem\)\] {
     height: clamp(18.75rem, 14.6716rem + 16.732vw, 34.75rem);
   }
@@ -2218,6 +2221,9 @@
   }
   .grid-cols-4 {
     grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .grid-cols-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
   .grid-cols-\[0fr\] {
     grid-template-columns: 0fr;
@@ -4552,6 +4558,9 @@
     }
     .xl\:col-start-4 {
       grid-column-start: 4;
+    }
+    .xl\:col-end-3 {
+      grid-column-end: 3;
     }
     .xl\:mx-auto {
       margin-inline: auto;
