@@ -424,8 +424,14 @@
   .top-\[-6\%\] {
     top: -6%;
   }
+  .top-\[-7\%\] {
+    top: -7%;
+  }
   .top-\[-8\%\] {
     top: -8%;
+  }
+  .top-\[-10\%\] {
+    top: -10%;
   }
   .top-\[-10px\] {
     top: -10px;
@@ -568,6 +574,9 @@
   .-right-70 {
     right: calc(var(--spacing) * -70);
   }
+  .-right-sec {
+    right: calc(var(--spacing-sec) * -1);
+  }
   .right-0 {
     right: 0px;
   }
@@ -651,6 +660,9 @@
   }
   .right-\[10\] {
     right: 10;
+  }
+  .right-sec {
+    right: var(--spacing-sec);
   }
   .-bottom-0 {
     bottom: 0px;
@@ -1284,6 +1296,12 @@
   .aspect-250\/333 {
     aspect-ratio: 250/333;
   }
+  .aspect-276\/367 {
+    aspect-ratio: 276/367;
+  }
+  .aspect-276\/528 {
+    aspect-ratio: 276/528;
+  }
   .aspect-285\/293 {
     aspect-ratio: 285/293;
   }
@@ -1292,6 +1310,18 @@
   }
   .aspect-332\/442 {
     aspect-ratio: 332/442;
+  }
+  .aspect-360\/401 {
+    aspect-ratio: 360/401;
+  }
+  .aspect-360\/481 {
+    aspect-ratio: 360/481;
+  }
+  .aspect-367\/533 {
+    aspect-ratio: 367/533;
+  }
+  .aspect-367\/583 {
+    aspect-ratio: 367/583;
   }
   .aspect-393\/572 {
     aspect-ratio: 393/572;
