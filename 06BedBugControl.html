@@ -299,8 +299,14 @@
         <div class="container">
           <div class="component">
             <div class="grid grid-cols-1 xl:grid-cols-9 row">
+
+                <span class="badge xl:hidden">Bettwanzenbekämpfung</span>
+                <h2 class="xl:hidden">
+                  Sofortkontakt für schnelle Hilfe bei Bettwanzen in
+                  Mönchengladbach und Umgebung:
+                </h2>
               <div
-                class="relative not-xl:pt-50 xl:col-span-4 col justify-center not-xl:items-center xl:items-end not-xl:order-2!"
+                class="relative not-xl:pt-50 xl:col-span-4 col justify-center not-xl:items-center xl:items-end "
               >
                 <div class="relative inline-block">
                   <img
@@ -335,10 +341,10 @@
                 </div>
               </div>
               <div
-                class="xl:col-span-5 xl:max-w-[90%] col justify-center not-xl:order-1!"
+                class="xl:col-span-5 xl:max-w-[90%] col justify-center"
               >
-                <span class="badge">Bettwanzenbekämpfung</span>
-                <h2>
+                <span class="badge not-xl:hidden">Bettwanzenbekämpfung</span>
+                <h2 class="not-xl:hidden">
                   Sofortkontakt für schnelle Hilfe bei Bettwanzen in
                   Mönchengladbach und Umgebung:
                 </h2>
@@ -992,7 +998,7 @@
                 </div>
               </div>
               <div
-                class="col-span-5 flex flex-col items-center justify-center gap-40 ctm_sec overflow-visible relative h-fit size-full mx-auto my-auto!"
+                class="xl:col-span-5 flex flex-col items-center justify-center gap-40 ctm_sec overflow-visible relative h-fit size-full mx-auto my-auto!"
               >
                 <!-- Main image wrapper -->
                 <div class="relative inline-block w-full">
@@ -1272,6 +1278,7 @@
                     Jeder kann sie bekommen
                   </p>
                 </div>
+                <a href="" class="btn btn-primary">Telefonische Erstberatung</a>
               </div>
               <div class="xl:w-[25%] free_text gap-40 justify-center">
                 <div class="space-y-24 ctm-list">
@@ -1311,7 +1318,7 @@
                   </ul>
                 </div>
               </div>
-              <div class="xl:w-[37.5%] free_text gap-40 justify-end">
+              <div class="xl:w-[37.5%] free_text gap-40 items-stretch ">
                 <div class="paragraph">
                   <p>
                     Sie sehen, wie schnell Sie daheim oder auf Reisen mit
@@ -1353,7 +1360,12 @@
         <div class="container">
           <div class="component">
             <div class="grid grid-cols-1 xl:grid-cols-2 row">
-              <div class="w-full max-w-825 mx-auto overflow-hidden not-xl:order-2">
+              <h2 class="xl:hidden">
+                  Weshalb Sie bei einem Wanzenbefall schnell handeln sollten!
+                </h2>
+              <div
+                class="w-full max-w-825 mx-auto overflow-hidden "
+              >
                 <div class="relative mx-auto aspect-784/825 w-full max-w-784">
                   <!-- Image 1: Top -->
                   <div
@@ -1390,9 +1402,9 @@
                 </div>
               </div>
               <div
-                class="flex flex-col justify-center gap-[clamp(2.5rem,1.8627rem+2.6144vw,5rem)] not-xl:order-1"
+                class="flex flex-col justify-center gap-[clamp(2.5rem,1.8627rem+2.6144vw,5rem)] "
               >
-                <h2>
+                <h2 class="not-xl:hidden">
                   Weshalb Sie bei einem Wanzenbefall schnell handeln sollten!
                 </h2>
                 <div class="free_text">
@@ -1487,50 +1499,14 @@
       </section>
 
       <!-- Diskretion? -->
-      <section class="py-sec">
+      <section class="py-sec ctm_sec">
         <div class="container">
           <div class="component">
             <div class="col">
-              <div class="grid grid-cols-1 lg:grid-cols-4 row">
-                <div class="lg:col-span-3">
-                  <div class="col">
-                    <div class="free_text">
-                      <h2>
-                        Diskretion? Wir sind stolz auf unseren Hygienestandard
-                      </h2>
-                    </div>
-                    <div class="paragraph">
-                      <p>
-                        Seit jeher kämpft die Schädlingsbekämpfung mit einem
-                        zweifelhaften Image. Zu Unrecht!
-                      </p>
-                      <p>
-                        Denn moderne Schädlingsbekämpfung beginnt schon lange
-                        vor dem Befall. Nämlich bei der Prävention.
-                      </p>
-                      <p>
-                        Deshalb zeichnet es sich seit einiger Zeit ab, dass
-                        immer mehr Unternehmen dazu übergehen, ihre
-                        Schädlingsbekämpfungsmaßnahmen als Teil der
-                        Hygienemaßnahmen zu verstehen.
-                      </p>
-                      <p>
-                        Ganz bewusst zeigen diese Unternehmen ihren Kunden, dass
-                        sie nicht erst dann etwas unternehmen, wenn Schädlinge
-                        sich schon breit gemacht haben.
-                      </p>
-                      <p>
-                        Im Gegenteil: Selbstbewusst zeigen sie ihren Kunden,
-                        dass sie aktiv durch gezielte und professionelle
-                        Präventionsmaßnahmen ganz gezielt gegen die Schädlinge
-                        vorgehen, die in ihrer Branche besonders häufig
-                        vorkommen.
-                      </p>
-                    </div>
-                  </div>
-                </div>
+              <div class="lg:flow-root col">
+                <!-- Floating image -->
                 <div
-                  class="border_rounded overflow-hidden h-[clamp(22.875rem,22.0784rem+3.268vw,26rem)]"
+                  class="border_rounded overflow-hidden h-[clamp(22.875rem,22.0784rem+3.268vw,26rem)] w-full lg:w-[30%] xl:w-[25%] lg:float-right lg:ml-40 lg:mb-20"
                 >
                   <img
                     src="assets/images/Draft9.webp"
@@ -1538,8 +1514,41 @@
                     class="size-full object-cover object-center"
                   />
                 </div>
-              </div>
 
+                <div class="col">
+                  <h2>
+                    Diskretion? Wir sind stolz auf unseren Hygienestandard
+                  </h2>
+                  <!-- Text wraps around image -->
+                  <div class="paragraph">
+                    <p>
+                      Seit jeher kämpft die Schädlingsbekämpfung mit einem
+                      zweifelhaften Image. Zu Unrecht!
+                    </p>
+                    <p>
+                      Denn moderne Schädlingsbekämpfung beginnt schon lange vor
+                      dem Befall. Nämlich bei der Prävention.
+                    </p>
+                    <p>
+                      Deshalb zeichnet es sich seit einiger Zeit ab, dass immer
+                      mehr Unternehmen dazu übergehen, ihre
+                      Schädlingsbekämpfungsmaßnahmen als Teil der
+                      Hygienemaßnahmen zu verstehen.
+                    </p>
+                    <p>
+                      Ganz bewusst zeigen diese Unternehmen ihren Kunden, dass
+                      sie nicht erst dann etwas unternehmen, wenn Schädlinge
+                      sich schon breit gemacht haben.
+                    </p>
+                    <p>
+                      Im Gegenteil: Selbstbewusst zeigen sie ihren Kunden, dass
+                      sie aktiv durch gezielte und professionelle
+                      Präventionsmaßnahmen ganz gezielt gegen die Schädlinge
+                      vorgehen, die in ihrer Branche besonders häufig vorkommen.
+                    </p>
+                  </div>
+                </div>
+              </div>
               <div class="paragraph">
                 <p>
                   In anderen Ländern ist es längst üblich, dass Unternehmen die
@@ -1566,6 +1575,15 @@
               </div>
             </div>
           </div>
+        </div>
+        <div
+          class="absolute top-0 -z-10 left-[6%] h-[clamp(3.75rem,3rem+3.75vw,7.5rem)] hidden xl:block not-lg:hidden"
+        >
+          <img
+            src="././assets/icons/Bettwanzenbekämpfung05.svg"
+            alt=""
+            class="size-full"
+          />
         </div>
       </section>
 

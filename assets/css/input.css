@@ -897,7 +897,7 @@
 .ser-from-subject select,
 .ser-from-subject textarea {
   @apply w-full px-14 py-12 rounded-xl border-[1.5px]
-    border-bordercolor bg-white outline-none
+    border-bordercolor bg-transparent outline-none
     hover:border-primary
     focus:border-primary focus:ring-0 transition;
 }
