@@ -1819,6 +1819,9 @@
   .max-h-\[clamp\(3\.75rem\,2\.6974rem\+4\.2105vw\,7\.75rem\)\] {
     max-height: clamp(3.75rem, 2.6974rem + 4.2105vw, 7.75rem);
   }
+  .max-h-\[clamp\(18\.75rem\,10\.8125rem\+39\.6875vw\,58\.4375rem\)\] {
+    max-height: clamp(18.75rem, 10.8125rem + 39.6875vw, 58.4375rem);
+  }
   .min-h-0 {
     min-height: 0px;
   }
@@ -1830,6 +1833,9 @@
   }
   .min-h-245 {
     min-height: calc(var(--spacing) * 245);
+  }
+  .min-h-256 {
+    min-height: calc(var(--spacing) * 256);
   }
   .min-h-280 {
     min-height: calc(var(--spacing) * 280);
