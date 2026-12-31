@@ -304,8 +304,14 @@
   .-top-12 {
     top: calc(var(--spacing) * -12);
   }
+  .-top-30 {
+    top: calc(var(--spacing) * -30);
+  }
   .-top-35 {
     top: calc(var(--spacing) * -35);
+  }
+  .-top-40 {
+    top: calc(var(--spacing) * -40);
   }
   .-top-44 {
     top: calc(var(--spacing) * -44);
@@ -318,6 +324,12 @@
   }
   .-top-130 {
     top: calc(var(--spacing) * -130);
+  }
+  .-top-\[20\%\] {
+    top: calc(20% * -1);
+  }
+  .-top-\[20\] {
+    top: calc(20 * -1);
   }
   .-top-\[clamp\(3\.3125rem\,3\.1691rem\+0\.5882vw\,3\.875rem\)\] {
     top: calc(clamp(3.3125rem, 3.1691rem + 0.5882vw, 3.875rem) * -1);
@@ -339,6 +351,9 @@
   }
   .-top-\[clamp\(6\.875rem\,4\.6446rem\+9\.1503vw\,15\.625rem\)\] {
     top: calc(clamp(6.875rem, 4.6446rem + 9.1503vw, 15.625rem) * -1);
+  }
+  .-top-\[clamp\(7\.8125rem\,5\.5662rem\+9\.2157vw\,16\.625rem\)\] {
+    top: calc(clamp(7.8125rem, 5.5662rem + 9.2157vw, 16.625rem) * -1);
   }
   .top-0 {
     top: 0px;
@@ -391,11 +406,17 @@
   .top-514 {
     top: calc(var(--spacing) * 514);
   }
+  .top-\[-1\%\] {
+    top: -1%;
+  }
   .top-\[-1\.7\%\] {
     top: -1.7%;
   }
   .top-\[-2\%\] {
     top: -2%;
+  }
+  .top-\[-3\%\] {
+    top: -3%;
   }
   .top-\[-4\%\] {
     top: -4%;
@@ -436,6 +457,9 @@
   .top-\[-\] {
     top: -;
   }
+  .top-\[1\%\] {
+    top: 1%;
+  }
   .top-\[2\%\] {
     top: 2%;
   }
@@ -453,6 +477,12 @@
   }
   .top-\[9\.5\%\] {
     top: 9.5%;
+  }
+  .top-\[10\%\] {
+    top: 10%;
+  }
+  .top-\[10\] {
+    top: 10;
   }
   .top-\[12\.8\%\] {
     top: 12.8%;
@@ -736,11 +766,20 @@
   .bottom-8 {
     bottom: calc(var(--spacing) * 8);
   }
+  .bottom-10 {
+    bottom: calc(var(--spacing) * 10);
+  }
   .bottom-15 {
     bottom: calc(var(--spacing) * 15);
   }
   .bottom-16 {
     bottom: calc(var(--spacing) * 16);
+  }
+  .bottom-20 {
+    bottom: calc(var(--spacing) * 20);
+  }
+  .bottom-40 {
+    bottom: calc(var(--spacing) * 40);
   }
   .bottom-55 {
     bottom: calc(var(--spacing) * 55);
@@ -751,20 +790,32 @@
   .bottom-400 {
     bottom: calc(var(--spacing) * 400);
   }
+  .bottom-\[-\%\] {
+    bottom: -%;
+  }
   .bottom-\[-1\.5\%\] {
     bottom: -1.5%;
   }
   .bottom-\[-2\%\] {
     bottom: -2%;
   }
+  .bottom-\[-8\%\] {
+    bottom: -8%;
+  }
   .bottom-\[-10\%\] {
     bottom: -10%;
+  }
+  .bottom-\[-12\%\] {
+    bottom: -12%;
   }
   .bottom-\[-32\%\] {
     bottom: -32%;
   }
   .bottom-\[0\.5\%\] {
     bottom: 0.5%;
+  }
+  .bottom-\[0\] {
+    bottom: 0;
   }
   .bottom-\[5\%\] {
     bottom: 5%;
@@ -778,8 +829,17 @@
   .bottom-\[20\%\] {
     bottom: 20%;
   }
+  .bottom-\[20\] {
+    bottom: 20;
+  }
   .bottom-\[21\%\] {
     bottom: 21%;
+  }
+  .bottom-\[40\] {
+    bottom: 40;
+  }
+  .bottom-\[80\] {
+    bottom: 80;
   }
   .bottom-sec {
     bottom: var(--spacing-sec);
@@ -802,6 +862,9 @@
   .left-1\/4 {
     left: calc(1 / 4 * 100%);
   }
+  .left-1\/5 {
+    left: calc(1 / 5 * 100%);
+  }
   .left-2 {
     left: calc(var(--spacing) * 2);
   }
@@ -810,6 +873,9 @@
   }
   .left-3 {
     left: calc(var(--spacing) * 3);
+  }
+  .left-3\/4 {
+    left: calc(3 / 4 * 100%);
   }
   .left-3\/5 {
     left: calc(3 / 5 * 100%);
@@ -862,6 +928,9 @@
   .left-\[5\%\] {
     left: 5%;
   }
+  .left-\[5\] {
+    left: 5;
+  }
   .left-\[6\%\] {
     left: 6%;
   }
@@ -886,11 +955,20 @@
   .left-\[18\%\] {
     left: 18%;
   }
+  .left-\[20\%\] {
+    left: 20%;
+  }
   .left-\[23\.8\%\] {
     left: 23.8%;
   }
   .left-\[24\%\] {
     left: 24%;
+  }
+  .left-\[25\%\] {
+    left: 25%;
+  }
+  .left-\[25\] {
+    left: 25;
   }
   .left-\[27\%\] {
     left: 27%;
@@ -1441,6 +1519,9 @@
   .h-70 {
     height: calc(var(--spacing) * 70);
   }
+  .h-85 {
+    height: calc(var(--spacing) * 85);
+  }
   .h-105 {
     height: calc(var(--spacing) * 105);
   }
@@ -1564,6 +1645,9 @@
   .h-\[clamp\(4\.5625rem\,3\.0172rem\+6\.3399vw\,10\.625rem\)\] {
     height: clamp(4.5625rem, 3.0172rem + 6.3399vw, 10.625rem);
   }
+  .h-\[clamp\(5\.5rem\,3\.875rem\+6\.6667vw\,11\.875rem\)\] {
+    height: clamp(5.5rem, 3.875rem + 6.6667vw, 11.875rem);
+  }
   .h-\[clamp\(5\.5rem\,3\.3971rem\+8\.6275vw\,13\.75rem\)\] {
     height: clamp(5.5rem, 3.3971rem + 8.6275vw, 13.75rem);
   }
@@ -1585,6 +1669,9 @@
   .h-\[clamp\(5rem\,3\.5375rem\+7\.3125vw\,12\.3125rem\)\] {
     height: clamp(5rem, 3.5375rem + 7.3125vw, 12.3125rem);
   }
+  .h-\[clamp\(5rem\,3\.9804rem\+4\.183vw\,9rem\)\] {
+    height: clamp(5rem, 3.9804rem + 4.183vw, 9rem);
+  }
   .h-\[clamp\(6\.5rem\,5\.098rem\+5\.7516vw\,12rem\)\] {
     height: clamp(6.5rem, 5.098rem + 5.7516vw, 12rem);
   }
@@ -1605,6 +1692,9 @@
   }
   .h-\[clamp\(6\.75rem\,2\.4167rem\+17\.7778vw\,23\.75rem\)\] {
     height: clamp(6.75rem, 2.4167rem + 17.7778vw, 23.75rem);
+  }
+  .h-\[clamp\(6\.75rem\,4\.0098rem\+11\.2418vw\,17\.5rem\)\] {
+    height: clamp(6.75rem, 4.0098rem + 11.2418vw, 17.5rem);
   }
   .h-\[clamp\(6\.75rem\,4\.5833rem\+8\.8889vw\,15\.25rem\)\] {
     height: clamp(6.75rem, 4.5833rem + 8.8889vw, 15.25rem);
@@ -1714,6 +1804,12 @@
   .h-\[clamp\(7\.8125rem\,1\.9531rem\+18\.75vw\,12\.5rem\)\] {
     height: clamp(7.8125rem, 1.9531rem + 18.75vw, 12.5rem);
   }
+  .h-\[clamp\(7\.8125rem\,5\.5662rem\+9\.2157vw\,16\.625rem\)\] {
+    height: clamp(7.8125rem, 5.5662rem + 9.2157vw, 16.625rem);
+  }
+  .h-\[clamp\(7rem\,4\.5466rem\+10\.0654vw\,16\.625rem\)\] {
+    height: clamp(7rem, 4.5466rem + 10.0654vw, 16.625rem);
+  }
   .h-\[clamp\(7rem\,5\.0875rem\+9\.5625vw\,16\.5625rem\)\] {
     height: clamp(7rem, 5.0875rem + 9.5625vw, 16.5625rem);
   }
@@ -1770,6 +1866,9 @@
   }
   .h-\[clamp\(41\.375rem\,39\.6rem\+8\.875vw\,50\.25rem\)\] {
     height: clamp(41.375rem, 39.6rem + 8.875vw, 50.25rem);
+  }
+  .h-\[font-size\:clamp\(5\.5rem\,3\.875rem\+6\.6667vw\,11\.875rem\)\] {
+    height: clamp(5.5rem, 3.875rem + 6.6667vw, 11.875rem);
   }
   .h-auto {
     height: auto;
@@ -2085,6 +2184,10 @@
     --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
+  .-translate-x-1\/3 {
+    --tw-translate-x: calc(calc(1 / 3 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
   .translate-x-0 {
     --tw-translate-x: 0px;
     translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -2113,6 +2216,10 @@
     --tw-translate-y: calc(var(--spacing) * -30);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
+  .-translate-y-\[10\%\] {
+    --tw-translate-y: calc(10% * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
   .translate-y-0 {
     --tw-translate-y: 0px;
     translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -2127,6 +2234,38 @@
   }
   .translate-y-30 {
     --tw-translate-y: calc(var(--spacing) * 30);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-\[-10\%\] {
+    --tw-translate-y: -10%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-\[-20\%\] {
+    --tw-translate-y: -20%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-\[0\%\] {
+    --tw-translate-y: 0%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-\[10\%\] {
+    --tw-translate-y: 10%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-\[20\%\] {
+    --tw-translate-y: 20%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-\[40\%\] {
+    --tw-translate-y: 40%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-\[50\%\] {
+    --tw-translate-y: 50%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-\[60\%\] {
+    --tw-translate-y: 60%;
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
   .scale-0 {
@@ -2157,6 +2296,14 @@
     --tw-scale-x: -1;
     scale: var(--tw-scale-x) var(--tw-scale-y);
   }
+  .scale-x-\[-\] {
+    --tw-scale-x: -;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
+  .scale-x-\[-x\] {
+    --tw-scale-x: -x;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
   .scale-\[0\.98\] {
     scale: 0.98;
   }
@@ -2166,8 +2313,14 @@
   .-rotate-16 {
     rotate: calc(16deg * -1);
   }
+  .-rotate-19 {
+    rotate: calc(19deg * -1);
+  }
   .-rotate-20 {
     rotate: calc(20deg * -1);
+  }
+  .-rotate-21 {
+    rotate: calc(21deg * -1);
   }
   .-rotate-34 {
     rotate: calc(34deg * -1);
@@ -2504,6 +2657,9 @@
   }
   .overflow-visible {
     overflow: visible;
+  }
+  .overflow-visible\! {
+    overflow: visible !important;
   }
   .overflow-x-hidden {
     overflow-x: hidden;
@@ -3322,6 +3478,9 @@
     .not-lg\:relative {
       position: relative;
     }
+    .not-lg\:top-\[-20\%\] {
+      top: -20%;
+    }
     .not-lg\:top-\[2\%\] {
       top: 2%;
     }
@@ -3334,11 +3493,17 @@
     .not-lg\:left-1\/2 {
       left: calc(1 / 2 * 100%);
     }
+    .not-lg\:left-20 {
+      left: calc(var(--spacing) * 20);
+    }
     .not-lg\:order-1\! {
       order: 1 !important;
     }
     .not-lg\:order-2 {
       order: 2;
+    }
+    .not-lg\:mt-40 {
+      margin-top: calc(var(--spacing) * 40);
     }
     .not-lg\:hidden {
       display: none;
@@ -3354,6 +3519,14 @@
     }
     .not-lg\:-translate-x-1\/2 {
       --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .not-lg\:translate-x-1\/2 {
+      --tw-translate-x: calc(1 / 2 * 100%);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .not-lg\:translate-y-\[60\%\] {
+      --tw-translate-y: 60%;
       translate: var(--tw-translate-x) var(--tw-translate-y);
     }
     .not-lg\:flex-col {
@@ -3404,8 +3577,14 @@
     .not-xl\:right-20 {
       right: calc(var(--spacing) * 20);
     }
+    .not-xl\:right-\[\%\] {
+      right: %;
+    }
     .not-xl\:right-\[2\%\] {
       right: 2%;
+    }
+    .not-xl\:right-\[5\%\] {
+      right: 5%;
     }
     .not-xl\:bottom-\[-2\%\] {
       bottom: -2%;
@@ -3418,6 +3597,9 @@
     }
     .not-xl\:left-1\/2 {
       left: calc(1 / 2 * 100%);
+    }
+    .not-xl\:left-20 {
+      left: calc(var(--spacing) * 20);
     }
     .not-xl\:left-25 {
       left: calc(var(--spacing) * 25);
@@ -3445,6 +3627,9 @@
     }
     .not-xl\:mr-auto {
       margin-right: auto;
+    }
+    .not-xl\:mb-40 {
+      margin-bottom: calc(var(--spacing) * 40);
     }
     .not-xl\:hidden {
       display: none;
@@ -3631,6 +3816,9 @@
     }
     .sm\:left-\[-5\%\] {
       left: -5%;
+    }
+    .sm\:left-\[10\%\] {
+      left: 10%;
     }
     .sm\:left-\[40\%\] {
       left: 40%;
@@ -3914,6 +4102,24 @@
     .md\:bottom-75 {
       bottom: calc(var(--spacing) * 75);
     }
+    .md\:bottom-\[-8\%\] {
+      bottom: -8%;
+    }
+    .md\:bottom-\[-12\%\] {
+      bottom: -12%;
+    }
+    .md\:bottom-\[-18\%\] {
+      bottom: -18%;
+    }
+    .md\:bottom-\[-28\%\] {
+      bottom: -28%;
+    }
+    .md\:bottom-\[-33\%\] {
+      bottom: -33%;
+    }
+    .md\:bottom-\[-36\%\] {
+      bottom: -36%;
+    }
     .md\:left-1\/3 {
       left: calc(1 / 3 * 100%);
     }
@@ -4147,6 +4353,9 @@
     .lg\:top-\[-10\%\] {
       top: -10%;
     }
+    .lg\:top-\[-10\] {
+      top: -10;
+    }
     .lg\:top-\[-15\%\] {
       top: -15%;
     }
@@ -4224,6 +4433,9 @@
     }
     .lg\:right-\[30\%\] {
       right: 30%;
+    }
+    .lg\:right-\[38\%\] {
+      right: 38%;
     }
     .lg\:-bottom-0 {
       bottom: 0px;
@@ -4507,17 +4719,38 @@
     .xl\:top-150 {
       top: calc(var(--spacing) * 150);
     }
+    .xl\:top-\[\*6\] {
+      top: *6;
+    }
+    .xl\:top-\[-\%\] {
+      top: -%;
+    }
     .xl\:top-\[-2\%\] {
       top: -2%;
+    }
+    .xl\:top-\[-3\%\] {
+      top: -3%;
     }
     .xl\:top-\[-4\%\] {
       top: -4%;
     }
+    .xl\:top-\[-6\%\] {
+      top: -6%;
+    }
+    .xl\:top-\[-6\] {
+      top: -6;
+    }
     .xl\:top-\[-7\%\] {
       top: -7%;
     }
+    .xl\:top-\[-8\%\] {
+      top: -8%;
+    }
     .xl\:top-\[-15\%\] {
       top: -15%;
+    }
+    .xl\:top-\[6\%\] {
+      top: 6%;
     }
     .xl\:top-\[7\.5\%\] {
       top: 7.5%;
@@ -4560,6 +4793,9 @@
     }
     .xl\:bottom-\[-8\%\] {
       bottom: -8%;
+    }
+    .xl\:bottom-\[-12\%\] {
+      bottom: -12%;
     }
     .xl\:bottom-\[8\%\] {
       bottom: 8%;
@@ -4956,6 +5192,9 @@
     }
   }
   @media (width >= 1620px) {
+    .\33 xl\:top-\[-4\%\] {
+      top: -4%;
+    }
     .\33 xl\:max-w-1060 {
       max-width: calc(var(--spacing) * 1060);
     }
