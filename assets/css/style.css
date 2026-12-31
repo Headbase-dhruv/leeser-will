@@ -313,6 +313,9 @@
   .-top-70 {
     top: calc(var(--spacing) * -70);
   }
+  .-top-100 {
+    top: calc(var(--spacing) * -100);
+  }
   .-top-130 {
     top: calc(var(--spacing) * -130);
   }
@@ -330,6 +333,12 @@
   }
   .-top-\[clamp\(6\.5rem\,5\.5rem\+1vw\,7\.5rem\)\] {
     top: calc(clamp(6.5rem, 5.5rem + 1vw, 7.5rem) * -1);
+  }
+  .-top-\[clamp\(6\.875rem\,4\.3738rem\+10\.2614vw\,16\.6875rem\)\] {
+    top: calc(clamp(6.875rem, 4.3738rem + 10.2614vw, 16.6875rem) * -1);
+  }
+  .-top-\[clamp\(6\.875rem\,4\.6446rem\+9\.1503vw\,15\.625rem\)\] {
+    top: calc(clamp(6.875rem, 4.6446rem + 9.1503vw, 15.625rem) * -1);
   }
   .top-0 {
     top: 0px;
@@ -394,6 +403,9 @@
   .top-\[-4\.5\%\] {
     top: -4.5%;
   }
+  .top-\[-5\%\] {
+    top: -5%;
+  }
   .top-\[-6\%\] {
     top: -6%;
   }
@@ -412,11 +424,26 @@
   .top-\[-18\%\] {
     top: -18%;
   }
+  .top-\[-20\%\] {
+    top: -20%;
+  }
+  .top-\[-20\] {
+    top: -20;
+  }
+  .top-\[-25\%\] {
+    top: -25%;
+  }
+  .top-\[-\] {
+    top: -;
+  }
   .top-\[2\%\] {
     top: 2%;
   }
   .top-\[3\.8\%\] {
     top: 3.8%;
+  }
+  .top-\[4\%\] {
+    top: 4%;
   }
   .top-\[6\%\] {
     top: 6%;
@@ -490,6 +517,9 @@
   .top-\[49\%\] {
     top: 49%;
   }
+  .top-\[50\%\] {
+    top: 50%;
+  }
   .top-\[53\%\] {
     top: 53%;
   }
@@ -538,8 +568,20 @@
   .top-full {
     top: 100%;
   }
+  .-right-2 {
+    right: calc(var(--spacing) * -2);
+  }
+  .-right-5 {
+    right: calc(var(--spacing) * -5);
+  }
+  .-right-10 {
+    right: calc(var(--spacing) * -10);
+  }
   .-right-15 {
     right: calc(var(--spacing) * -15);
+  }
+  .-right-16 {
+    right: calc(var(--spacing) * -16);
   }
   .-right-70 {
     right: calc(var(--spacing) * -70);
@@ -556,11 +598,35 @@
   .right-1\/2 {
     right: calc(1 / 2 * 100%);
   }
+  .right-1\/3 {
+    right: calc(1 / 3 * 100%);
+  }
+  .right-1\/5 {
+    right: calc(1 / 5 * 100%);
+  }
+  .right-1\/6 {
+    right: calc(1 / 6 * 100%);
+  }
+  .right-1\/8 {
+    right: calc(1 / 8 * 100%);
+  }
+  .right-1\/9 {
+    right: calc(1 / 9 * 100%);
+  }
+  .right-2 {
+    right: calc(var(--spacing) * 2);
+  }
+  .right-2\/3 {
+    right: calc(2 / 3 * 100%);
+  }
   .right-7 {
     right: calc(var(--spacing) * 7);
   }
   .right-8 {
     right: calc(var(--spacing) * 8);
+  }
+  .right-16 {
+    right: calc(var(--spacing) * 16);
   }
   .right-20 {
     right: calc(var(--spacing) * 20);
@@ -577,14 +643,41 @@
   .right-85 {
     right: calc(var(--spacing) * 85);
   }
+  .right-\[-1\%\] {
+    right: -1%;
+  }
+  .right-\[-1\.5\%\] {
+    right: -1.5%;
+  }
+  .right-\[-2\%\] {
+    right: -2%;
+  }
   .right-\[-4\%\] {
     right: -4%;
+  }
+  .right-\[-5\%\] {
+    right: -5%;
+  }
+  .right-\[-5\] {
+    right: -5;
   }
   .right-\[-7\%\] {
     right: -7%;
   }
+  .right-\[-20\%\] {
+    right: -20%;
+  }
   .right-\[-21\%\] {
     right: -21%;
+  }
+  .right-\[-22\%\] {
+    right: -22%;
+  }
+  .right-\[-23\%\] {
+    right: -23%;
+  }
+  .right-\[-24\%\] {
+    right: -24%;
   }
   .right-\[-70px\] {
     right: -70px;
@@ -601,11 +694,17 @@
   .right-\[5\%\] {
     right: 5%;
   }
+  .right-\[5\] {
+    right: 5;
+  }
   .right-\[8\%\] {
     right: 8%;
   }
   .right-\[10\%\] {
     right: 10%;
+  }
+  .right-\[20\%\] {
+    right: 20%;
   }
   .-bottom-25 {
     bottom: calc(var(--spacing) * -25);
@@ -621,6 +720,9 @@
   }
   .-bottom-70 {
     bottom: calc(var(--spacing) * -70);
+  }
+  .-bottom-75 {
+    bottom: calc(var(--spacing) * -75);
   }
   .-bottom-100 {
     bottom: calc(var(--spacing) * -100);
@@ -729,6 +831,9 @@
   }
   .left-1330 {
     left: calc(var(--spacing) * 1330);
+  }
+  .left-\[\%\] {
+    left: %;
   }
   .left-\[-1\%\] {
     left: -1%;
@@ -1027,6 +1132,9 @@
   .mt-18 {
     margin-top: calc(var(--spacing) * 18);
   }
+  .mt-24 {
+    margin-top: calc(var(--spacing) * 24);
+  }
   .mt-30 {
     margin-top: calc(var(--spacing) * 30);
   }
@@ -1071,6 +1179,9 @@
   }
   .mb-32 {
     margin-bottom: calc(var(--spacing) * 32);
+  }
+  .mb-40 {
+    margin-bottom: calc(var(--spacing) * 40);
   }
   .mb-80 {
     margin-bottom: calc(var(--spacing) * 80);
@@ -1196,6 +1307,9 @@
   }
   .aspect-603\/730 {
     aspect-ratio: 603/730;
+  }
+  .aspect-662\/500 {
+    aspect-ratio: 662/500;
   }
   .aspect-694\/490 {
     aspect-ratio: 694/490;
@@ -1432,6 +1546,12 @@
   .h-\[clamp\(4\.125rem\,2\.825rem\+6\.5vw\,10\.625rem\)\] {
     height: clamp(4.125rem, 2.825rem + 6.5vw, 10.625rem);
   }
+  .h-\[clamp\(4\.375rem\,1\.4755rem\+11\.8954vw\,15\.75rem\)\] {
+    height: clamp(4.375rem, 1.4755rem + 11.8954vw, 15.75rem);
+  }
+  .h-\[clamp\(4\.375rem\,2\.973rem\+5\.7516vw\,9\.875rem\)\] {
+    height: clamp(4.375rem, 2.973rem + 5.7516vw, 9.875rem);
+  }
   .h-\[clamp\(4\.375rem\,3\.125rem\+6\.25vw\,10\.625rem\)\] {
     height: clamp(4.375rem, 3.125rem + 6.25vw, 10.625rem);
   }
@@ -1443,6 +1563,9 @@
   }
   .h-\[clamp\(4\.5625rem\,3\.0172rem\+6\.3399vw\,10\.625rem\)\] {
     height: clamp(4.5625rem, 3.0172rem + 6.3399vw, 10.625rem);
+  }
+  .h-\[clamp\(5\.5rem\,3\.3971rem\+8\.6275vw\,13\.75rem\)\] {
+    height: clamp(5.5rem, 3.3971rem + 8.6275vw, 13.75rem);
   }
   .h-\[clamp\(5\.75rem\,4\.5125rem\+6\.1875vw\,11\.9375rem\)\] {
     height: clamp(5.75rem, 4.5125rem + 6.1875vw, 11.9375rem);
@@ -1468,6 +1591,9 @@
   .h-\[clamp\(6\.25rem\,-0\.7813rem\+22\.5vw\,11\.875rem\)\] {
     height: clamp(6.25rem, -0.7813rem + 22.5vw, 11.875rem);
   }
+  .h-\[clamp\(6\.25rem\,3\.3505rem\+11\.8954vw\,17\.625rem\)\] {
+    height: clamp(6.25rem, 3.3505rem + 11.8954vw, 17.625rem);
+  }
   .h-\[clamp\(6\.25rem\,5\.5rem\+3\.75vw\,10rem\)\] {
     height: clamp(6.25rem, 5.5rem + 3.75vw, 10rem);
   }
@@ -1492,6 +1618,9 @@
   .h-\[clamp\(6\.0625rem\,3\.864rem\+9\.0196vw\,14\.6875rem\)\] {
     height: clamp(6.0625rem, 3.864rem + 9.0196vw, 14.6875rem);
   }
+  .h-\[clamp\(6\.0625rem\,4\.5012rem\+6\.4052vw\,12\.1875rem\)\] {
+    height: clamp(6.0625rem, 4.5012rem + 6.4052vw, 12.1875rem);
+  }
   .h-\[clamp\(6\.625rem\,4\.55rem\+10\.375vw\,17rem\)\] {
     height: clamp(6.625rem, 4.55rem + 10.375vw, 17rem);
   }
@@ -1501,8 +1630,14 @@
   .h-\[clamp\(6\.625rem\,4\.5125rem\+10\.5625vw\,17\.1875rem\)\] {
     height: clamp(6.625rem, 4.5125rem + 10.5625vw, 17.1875rem);
   }
+  .h-\[clamp\(6\.875rem\,4\.3738rem\+10\.2614vw\,16\.6875rem\)\] {
+    height: clamp(6.875rem, 4.3738rem + 10.2614vw, 16.6875rem);
+  }
   .h-\[clamp\(6\.875rem\,4\.4056rem\+10\.1307vw\,16\.5625rem\)\] {
     height: clamp(6.875rem, 4.4056rem + 10.1307vw, 16.5625rem);
+  }
+  .h-\[clamp\(6\.875rem\,4\.6446rem\+9\.1503vw\,15\.625rem\)\] {
+    height: clamp(6.875rem, 4.6446rem + 9.1503vw, 15.625rem);
   }
   .h-\[clamp\(6\.875rem\,5\.025rem\+9\.25vw\,16\.125rem\)\] {
     height: clamp(6.875rem, 5.025rem + 9.25vw, 16.125rem);
@@ -1582,6 +1717,9 @@
   .h-\[clamp\(7rem\,5\.0875rem\+9\.5625vw\,16\.5625rem\)\] {
     height: clamp(7rem, 5.0875rem + 9.5625vw, 16.5625rem);
   }
+  .h-\[clamp\(8\.75rem\,6\.0417rem\+11\.1111vw\,19\.375rem\)\] {
+    height: clamp(8.75rem, 6.0417rem + 11.1111vw, 19.375rem);
+  }
   .h-\[clamp\(8\.125rem\,5\.576rem\+10\.4575vw\,18\.125rem\)\] {
     height: clamp(8.125rem, 5.576rem + 10.4575vw, 18.125rem);
   }
@@ -1593,6 +1731,9 @@
   }
   .h-\[clamp\(9\.6875rem\,6\.6304rem\+12\.2283vw\,12\.5rem\)\] {
     height: clamp(9.6875rem, 6.6304rem + 12.2283vw, 12.5rem);
+  }
+  .h-\[clamp\(9\.6875rem\,7\.2181rem\+10\.1307vw\,19\.375rem\)\] {
+    height: clamp(9.6875rem, 7.2181rem + 10.1307vw, 19.375rem);
   }
   .h-\[clamp\(9\.6875rem\,7\.4671rem\+8\.8816vw\,18\.125rem\)\] {
     height: clamp(9.6875rem, 7.4671rem + 8.8816vw, 18.125rem);
@@ -1608,6 +1749,9 @@
   }
   .h-\[clamp\(11\.75rem\,9\.6152rem\+8\.7582vw\,20\.125rem\)\] {
     height: clamp(11.75rem, 9.6152rem + 8.7582vw, 20.125rem);
+  }
+  .h-\[clamp\(11\.875rem\,9\.4534rem\+9\.9346vw\,21\.375rem\)\] {
+    height: clamp(11.875rem, 9.4534rem + 9.9346vw, 21.375rem);
   }
   .h-\[clamp\(16\.875rem\,13\.2108rem\+15\.0327vw\,31\.25rem\)\] {
     height: clamp(16.875rem, 13.2108rem + 15.0327vw, 31.25rem);
@@ -1654,6 +1798,15 @@
   .max-h-532 {
     max-height: calc(var(--spacing) * 532);
   }
+  .max-h-700 {
+    max-height: calc(var(--spacing) * 700);
+  }
+  .max-h-800 {
+    max-height: calc(var(--spacing) * 800);
+  }
+  .max-h-850 {
+    max-height: calc(var(--spacing) * 850);
+  }
   .max-h-\[80\%\] {
     max-height: 80%;
   }
@@ -1668,6 +1821,9 @@
   }
   .max-h-\[clamp\(18\.75rem\,10\.8125rem\+39\.6875vw\,58\.4375rem\)\] {
     max-height: clamp(18.75rem, 10.8125rem + 39.6875vw, 58.4375rem);
+  }
+  .max-h-fit {
+    max-height: fit-content;
   }
   .min-h-0 {
     min-height: 0px;
@@ -1687,11 +1843,32 @@
   .min-h-280 {
     min-height: calc(var(--spacing) * 280);
   }
+  .min-h-282 {
+    min-height: calc(var(--spacing) * 282);
+  }
+  .min-h-300 {
+    min-height: calc(var(--spacing) * 300);
+  }
   .min-h-440 {
     min-height: calc(var(--spacing) * 440);
   }
+  .min-h-500 {
+    min-height: calc(var(--spacing) * 500);
+  }
+  .min-h-500\! {
+    min-height: calc(var(--spacing) * 500) !important;
+  }
   .min-h-600 {
     min-height: calc(var(--spacing) * 600);
+  }
+  .min-h-600\! {
+    min-height: calc(var(--spacing) * 600) !important;
+  }
+  .min-h-615 {
+    min-height: calc(var(--spacing) * 615);
+  }
+  .min-h-615\! {
+    min-height: calc(var(--spacing) * 615) !important;
   }
   .min-h-800 {
     min-height: calc(var(--spacing) * 800);
@@ -1948,6 +2125,16 @@
     --tw-translate-y: calc(var(--spacing) * 10);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
+  .translate-y-30 {
+    --tw-translate-y: calc(var(--spacing) * 30);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .scale-0 {
+    --tw-scale-x: 0%;
+    --tw-scale-y: 0%;
+    --tw-scale-z: 0%;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
   .scale-90 {
     --tw-scale-x: 90%;
     --tw-scale-y: 90%;
@@ -2006,20 +2193,53 @@
   .-rotate-135 {
     rotate: calc(135deg * -1);
   }
+  .-rotate-165 {
+    rotate: calc(165deg * -1);
+  }
   .rotate-17 {
     rotate: 17deg;
   }
   .rotate-19 {
     rotate: 19deg;
   }
+  .rotate-20 {
+    rotate: 20deg;
+  }
+  .rotate-25 {
+    rotate: 25deg;
+  }
+  .rotate-30 {
+    rotate: 30deg;
+  }
+  .rotate-35 {
+    rotate: 35deg;
+  }
+  .rotate-38 {
+    rotate: 38deg;
+  }
   .rotate-40 {
     rotate: 40deg;
+  }
+  .rotate-45 {
+    rotate: 45deg;
   }
   .rotate-47 {
     rotate: 47deg;
   }
+  .rotate-55 {
+    rotate: 55deg;
+  }
+  .rotate-141 {
+    rotate: 141deg;
+  }
+  .rotate-165 {
+    rotate: 165deg;
+  }
   .rotate-180 {
     rotate: 180deg;
+  }
+  .rotate-235 {
+    rotate: 235deg;
   }
   .rotate-\[-34\.5deg\] {
     rotate: -34.5deg;
@@ -2750,6 +2970,10 @@
     --tw-leading: 1.6;
     line-height: 1.6;
   }
+  .leading-\[4\%\] {
+    --tw-leading: 4%;
+    line-height: 4%;
+  }
   .leading-none {
     --tw-leading: 1;
     line-height: 1;
@@ -3031,6 +3255,18 @@
     }
   }
   @media not (width >= 768px) {
+    .not-md\:top-\[-22\%\] {
+      top: -22%;
+    }
+    .not-md\:top-\[-24\%\] {
+      top: -24%;
+    }
+    .not-md\:top-\[22\%\] {
+      top: 22%;
+    }
+    .not-md\:top-\[22\] {
+      top: 22;
+    }
     .not-md\:right-0 {
       right: 0px;
     }
@@ -3045,6 +3281,9 @@
     }
     .not-md\:left-1\/2 {
       left: calc(1 / 2 * 100%);
+    }
+    .not-md\:mb-40 {
+      margin-bottom: calc(var(--spacing) * 40);
     }
     .not-md\:mb-70 {
       margin-bottom: calc(var(--spacing) * 70);
@@ -3375,6 +3614,12 @@
     .sm\:-right-80 {
       right: calc(var(--spacing) * -80);
     }
+    .sm\:right-\[-5\%\] {
+      right: -5%;
+    }
+    .sm\:right-\[-23\%\] {
+      right: -23%;
+    }
     .sm\:-bottom-50 {
       bottom: calc(var(--spacing) * -50);
     }
@@ -3416,6 +3661,12 @@
     }
     .sm\:inline-flex {
       display: inline-flex;
+    }
+    .sm\:aspect-662\/500 {
+      aspect-ratio: 662/500;
+    }
+    .sm\:aspect-662\/500\! {
+      aspect-ratio: 662/500 !important;
     }
     .sm\:size-24 {
       width: calc(var(--spacing) * 24);
@@ -3512,6 +3763,9 @@
     }
     .sm\:justify-self-center {
       justify-self: center;
+    }
+    .sm\:overflow-visible {
+      overflow: visible;
     }
     .sm\:rounded-2xl {
       border-radius: var(--radius-2xl);
@@ -3666,6 +3920,9 @@
     .md\:left-3\/5 {
       left: calc(3 / 5 * 100%);
     }
+    .md\:left-4\/5 {
+      left: calc(4 / 5 * 100%);
+    }
     .md\:left-40 {
       left: calc(var(--spacing) * 40);
     }
@@ -3713,6 +3970,9 @@
     }
     .md\:flex-1 {
       flex: 1;
+    }
+    .md\:rotate-35 {
+      rotate: 35deg;
     }
     .md\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3872,14 +4132,32 @@
     .lg\:top-30 {
       top: calc(var(--spacing) * 30);
     }
+    .lg\:top-\[-2\%\] {
+      top: -2%;
+    }
     .lg\:top-\[-3\.5\%\] {
       top: -3.5%;
+    }
+    .lg\:top-\[-4\%\] {
+      top: -4%;
+    }
+    .lg\:top-\[-6\%\] {
+      top: -6%;
+    }
+    .lg\:top-\[-10\%\] {
+      top: -10%;
     }
     .lg\:top-\[-15\%\] {
       top: -15%;
     }
     .lg\:top-\[-80px\] {
       top: -80px;
+    }
+    .lg\:top-\[0\%\] {
+      top: 0%;
+    }
+    .lg\:top-\[2\%\] {
+      top: 2%;
     }
     .lg\:top-\[5\%\] {
       top: 5%;
@@ -3895,6 +4173,12 @@
     }
     .lg\:top-\[18\%\] {
       top: 18%;
+    }
+    .lg\:top-\[20\%\] {
+      top: 20%;
+    }
+    .lg\:top-\[22\%\] {
+      top: 22%;
     }
     .lg\:top-\[30\%\] {
       top: 30%;
@@ -4291,6 +4575,21 @@
     }
     .xl\:left-1\/4 {
       left: calc(1 / 4 * 100%);
+    }
+    .xl\:left-3\/4 {
+      left: calc(3 / 4 * 100%);
+    }
+    .xl\:left-3\/5 {
+      left: calc(3 / 5 * 100%);
+    }
+    .xl\:left-3\/49 {
+      left: calc(3 / 49 * 100%);
+    }
+    .xl\:left-4\/5 {
+      left: calc(4 / 5 * 100%);
+    }
+    .xl\:left-8\/9 {
+      left: calc(8 / 9 * 100%);
     }
     .xl\:left-50 {
       left: calc(var(--spacing) * 50);
